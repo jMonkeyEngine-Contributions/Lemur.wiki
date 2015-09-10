@@ -139,3 +139,7 @@ Full source example:
                 });            
         }    
     }
+
+# What Next?
+
+A good place to start would be the more extensive [Documentation](https://github.com/jMonkeyEngine-Contributions/Lemur/wiki/Documentation) page.
