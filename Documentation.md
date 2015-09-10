@@ -24,10 +24,6 @@ Because many terms are highly overloaded in our environment, I will list some te
 
 The main Lemur set of GUI elements is organized as a simple class hierarchy extending JME's Spatial but this is mostly for convenience.  Each Spatial subclass is simply a setup of a regular spatial that provides setters/getters for GUI element attributes as well as convenience constructors.  Underneath, it's just a Spatial with a GuiControl.  GuiControl is what gives it the component stack and parent/child relationships necessary for layouts.  All of these GUI elements attempt to be a 'best practice' example of how to use the underlying Lemur modules to make new GUI elements.  It's probably worth studying the code if you ever intend to write your own elements.
 
-#### Base Element Class Hierarchy
-
-![Class Hierarchy](http://i.imgur.com/SEMp8Fa.png)
-
 ### Positioning and Size
 
 In OpenGL and jMonkeyEngine, the lower left corner of the screen is 0,0.  In UI layouts, this is often a painful translation to make all the time.  Lemur chooses to compromise by having GUI elements positioning in standard OpenGL space but otherwise grow and layout as if 0,0 is in the upper left.
@@ -35,6 +31,10 @@ In OpenGL and jMonkeyEngine, the lower left corner of the screen is 0,0.  In UI 
 ![Element Expansion](http://i.imgur.com/05Ghowf.png)
 
 So all GUI elements are positioned by their upper left corner and their size causes them to grow down and right.  Furthermore, in Containers, added children also grow down as one would expect in a user interface.
+
+#### Base Element Class Hierarchy
+
+![Class Hierarchy](http://i.imgur.com/SEMp8Fa.png)
 
 ### Panel 
 This the base class for all of the standard GUI elements.  It supports the following properties (thus all other components also support these properties):
