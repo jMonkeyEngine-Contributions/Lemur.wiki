@@ -49,7 +49,7 @@ The main Lemur set of GUI elements is organized as a simple class hierarchy exte
 
 In OpenGL and jMonkeyEngine, the lower left corner of the screen is 0,0.  In UI layouts, this is often a painful translation to make all the time.  Lemur chooses to compromise by having GUI elements positioning in standard OpenGL space but otherwise grow and layout as if 0,0 is in the upper left.
 
-![Element Expansion](http://i.imgur.com/05Ghowf.png)
+![Element Expansion](http://i.imgur.com/OjnC7mo.png)
 
 So all GUI elements are positioned by their upper left corner and their size causes them to grow down and right.  Furthermore, in Containers, added children also grow down as one would expect in a user interface.
 
