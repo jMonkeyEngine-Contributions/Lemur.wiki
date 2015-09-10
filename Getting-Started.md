@@ -13,7 +13,9 @@ Download the latest Lemur core jar from here: [Latest](https://github.com/jMonke
 
 It is also recommended to grab the latest Lemur-proto.jar as this contains many useful components that are 'incubating' and will eventually be included in the main module.  Check the [Lemur Releases](https://github.com/jMonkeyEngine-Contributions/Lemur/releases) page for the latest release.  [This](https://github.com/jMonkeyEngine-Contributions/Lemur/releases/tag/proto-v1.4.1) is the current release as of this writing.
 
-It might be worth grabbing the javadoc jar files for each or just bookmark the API javadoc link (Under Construction).
+It might be worth grabbing the javadoc jar files for each or just bookmark these links:
+* [Lemur API javadoc](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/)
+* [LemurProto API javadoc](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/)
 
 # Required Dependencies
 
