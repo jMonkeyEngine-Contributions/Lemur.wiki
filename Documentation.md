@@ -24,6 +24,10 @@ Because many terms are highly overloaded in our environment, I will list some te
 
 The main Lemur set of GUI elements is organized as a simple class hierarchy extending JME's Spatial but this is mostly for convenience.  Each Spatial subclass is simply a setup of a regular spatial that provides setters/getters for GUI element attributes as well as convenience constructors.  Underneath, it's just a Spatial with a GuiControl.  GuiControl is what gives it the component stack and parent/child relationships necessary for layouts.  All of these GUI elements attempt to be a 'best practice' example of how to use the underlying Lemur modules to make new GUI elements.  It's probably worth studying the code if you ever intend to write your own elements.
 
+#### Base Element Class Hierarchy
+
+![Class Hierarchy](http://i.imgur.com/SEMp8Fa.png)
+
 ### Panel
 This the base class for all of the standard GUI elements.  It supports the following properties (thus all other components also support these properties):
 * **background**: The background component for this element such as a QuadComponent.
@@ -32,7 +36,15 @@ This the base class for all of the standard GUI elements.  It supports the follo
 * **insetsComponent**: Overrides the insets value with a component that sits under the border component and can provide dynamic insets capability.  Defaults to InsetsComponent if the insets property is set.
 * **alpha**: Sets the alpha for any ColoredComponents in the component stack and also recurses to any child elements.  This can be used to fade in/out a whole hierarchy of GUI elements.
 
+### Container
 
+### Label
+
+### Button
+
+### TextField
+
+## Composite GUI Elements
 
 ## Containers and Layouts
 
