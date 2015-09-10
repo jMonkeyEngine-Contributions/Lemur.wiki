@@ -1,8 +1,6 @@
-# Introduction
-
 Lemur and its modules have many uses.  The best attempt has been made to organize the docs into sections based on the type of user.  If you are interested in just using one or two of the Lemur modules in your own project then check out the Modules Documentation (under construction).  Otherwise, read the general usage documentation that follows.
 
-## API Javadoc
+# API Javadoc
 
 It's always worth becoming familiar with the project javadocs and keeping these links handy:
 * [Lemur API javadoc](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/)
@@ -10,17 +8,17 @@ It's always worth becoming familiar with the project javadocs and keeping these 
 
 The API documentation is generated as part of the latest Lemur release and may have more up to date and specific information than these documentation pages contain.
 
-## Getting Started
+# Getting Started
 
 For information on downloading the proper jars, including them in your project, and creating a simple test app to check your installation, see the [Getting Started](https://github.com/jMonkeyEngine-Contributions/Lemur/wiki/Getting-Started) documentation.
 
-## Terms
+# Terms
 Because many terms are highly overloaded in our environment, I will list some terms and their specific semantic meaning throughout this documentation.
 
 * **GUI Element**: this is the main type of 'component' in a user interface.  It includes panels, buttons, sliders, etc..  Some frameworks call this a "component" but that word gets confusing in other contexts and Lemur uses component for another specific case.  So if you see the term "GUI Element" you know we are referring to the minimum user-facing interface 'thing'.  Sometimes the documentation will just say "element".
 * **Component**: GUI Elements are typically made up of layers of components called a Component Stack.
 
-## GUI Element Overview
+# GUI Element Overview
 
 The main Lemur set of GUI elements is organized as a simple class hierarchy extending JME's Spatial but this is mostly for convenience.  Each Spatial subclass is simply a setup of a regular spatial that provides setters/getters for GUI element attributes as well as convenience constructors.  Underneath, it's just a Spatial with a GuiControl.  GuiControl is what gives it the component stack and parent/child relationships necessary for layouts.  All of these GUI elements attempt to be a 'best practice' example of how to use the underlying Lemur modules to make new GUI elements.  It's probably worth studying the code if you ever intend to write your own elements.
 
@@ -32,11 +30,11 @@ In OpenGL and jMonkeyEngine, the lower left corner of the screen is 0,0.  In UI 
 
 So all GUI elements are positioned by their upper left corner and their size causes them to grow down and right.  Furthermore, in Containers, added children also grow down as one would expect in a user interface.
 
-#### Base Element Class Hierarchy
+### Base Element Class Hierarchy
 
 ![Class Hierarchy](http://i.imgur.com/SEMp8Fa.png)
 
-### Panel 
+## Panel 
 This the base class for all of the standard GUI elements.  It supports the following properties (thus all other components also support these properties):
 * **background**: The background component for this element such as a QuadComponent.
 * **border**: The border component for this element.  The border is 'underneath' the background.
@@ -46,7 +44,7 @@ This the base class for all of the standard GUI elements.  It supports the follo
 
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Panel.html)
 
-### Container
+## Container
 Extends Panel to provide child layout support.  Any of the standard layouts (BorderLayout, SpringLayout, etc.) can be used or any custom GuiLayout implementation.  Layout-specific constraints can be passed as part of the addChild() call to pass information about where and how the element might go in the layout.
 
 Properties:
@@ -54,7 +52,7 @@ Properties:
 
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Container.html)
 
-### Label
+## Label
 Extends Panel to provide text and icon display.  Includes three additional components in the component stack for text, shadow, and icon.
 
 Properties:
@@ -70,7 +68,7 @@ Properties:
 
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Label.html)
 
-### Button
+## Button
 Extends a Label to provide click and button action support.  This includes automatic text color change for mouse fly-over.
 
 Action commands can be registered to receive notification for different button events.  An addClickCommands() method provides convenience support for registering 'click' listeners.  Otherwise, commands can be registered to be notified for the following actions: ButtonAction.Down, ButtonAction.Up, ButtonAction.Click, ButtonAction.HighlightOn, and ButtonAction.HighlightOff
@@ -82,7 +80,7 @@ Includes all of Label's properties in addition to the following:
 
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Button.html)
 
-### TextField
+## TextField
 Allows single or multiline entry from the user if the text field is clicked.  Also supports specific key-map actions for what to do for tab, enter, etc. by adding entries to the actionMap.
 
 Properties:
@@ -97,17 +95,17 @@ Properties:
 
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/TextField.html)
 
-## Composite GUI Elements
+# Composite GUI Elements
 
-### Slider
-### ProgressBar
-### TabbedPanel
-### RollupPanel
+## Slider
+## ProgressBar
+## TabbedPanel
+## RollupPanel
 
-## Containers and Layouts
+# Containers and Layouts
 
-## Styling
+# Styling
 
-## Custom GUI Elements
+# Custom GUI Elements
 
-## Custom Components
+# Custom Components
