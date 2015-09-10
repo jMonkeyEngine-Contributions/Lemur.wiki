@@ -91,6 +91,11 @@ Properties:
 
 ## Composite GUI Elements
 
+### Slider
+### ProgressBar
+### TabbedPanel
+### RollupPanel
+
 ## Containers and Layouts
 
 ## Styling
