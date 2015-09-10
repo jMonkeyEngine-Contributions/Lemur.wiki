@@ -1,5 +1,28 @@
 Lemur and its modules have many uses.  The best attempt has been made to organize the docs into sections based on the type of user.  If you are interested in just using one or two of the Lemur modules in your own project then check out the Modules Documentation (under construction).  Otherwise, read the general usage documentation that follows.
 
+Table of Contents
+=================
+* [API Javadoc](#api-javadoc)
+* [Getting Started](#getting-started)
+* [Terms](#terms)
+* [GUI Element Overview](#gui-element-overview)
+    * [Positioning and Size](#positioning-and-size)
+    * [Base Element Class Hierarchy](#base-element-class-hierarchy)
+    * [Panel ](#panel) 
+    * [Container](#container)
+    * [Label](#label)
+    * [Button](#button)
+    * [TextField](#textfield)
+* [Composite GUI Elements](#composite-gui-elements)
+    * [Slider](#slider)
+    * [ProgressBar](#progressbar)
+    * [TabbedPanel](#tabbedpanel)
+    * [RollupPanel](#rolluppanel)
+* [Containers and Layouts](#containers-and-layouts)
+* [Styling](#styling)
+* [Custom GUI Elements](#custom-gui-elements)
+* [Custom Components](#custom-components)
+
 # API Javadoc
 
 It's always worth becoming familiar with the project javadocs and keeping these links handy:
