@@ -16,8 +16,11 @@ Table of Contents
 * [Composite GUI Elements](#composite-gui-elements)
     * [Slider](#slider)
     * [ProgressBar](#progressbar)
+    * [ListBox](#listbox)
     * [TabbedPanel](#tabbedpanel)
     * [RollupPanel](#rolluppanel)
+    * [GridPanel](#gridpanel)
+    * [ActionButton](#actionbutton)
 * [Containers and Layouts](#containers-and-layouts)
 * [Styling](#styling)
 * [Custom GUI Elements](#custom-gui-elements)
@@ -140,6 +143,8 @@ For styling, each nested element's style element ID is based on the element ID u
 * **.thumb.button**: The button that slides to change the value.
 * **.range**: The background of the area between the increment and decrement buttons.
 
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Slider.html)
+
 ## ProgressBar
 Presents a changing progress value as a bar that fills as the value reaches 100% of some bounded range.  The component can also optionally display the value itself and/or other text super-imposed over the progress bar.
 
@@ -156,8 +161,27 @@ For styling, each nested element's style element ID is based on the element ID u
 * **.label**: The label that displays the progress message.
 * **.value**: The Panel that grows/shrinks to show the progress value within the .container.
 
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/ProgressBar.html)
+
+## ListBox (proto)
+
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/ListBox.html)
+
 ## TabbedPanel
+
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/TabbedPanel.html)
+
 ## RollupPanel
+
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/RollupPanel.html)
+
+## GridPanel (proto)
+
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/GridPanel.html)
+
+## ActionButton (proto)
+
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/ActionButton.html)
 
 # Containers and Layouts
 
