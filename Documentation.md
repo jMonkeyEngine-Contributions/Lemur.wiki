@@ -191,13 +191,14 @@ Presents a child panel with a 'rollup' button that will expand/collapse the chil
 ## GridPanel (proto)
 Presents a subset grid of Panels as defined by a GridModel.  The GridModel can logically contain more values than can be displayed and the GridPanel will display a localized subset based on the current row/column and visibleRows/visibleColumns values.  This is the foundation for list box and table GUI elements.
 
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/GridPanel.html)
+
 ## OptionPanel and OptionPanelState (proto)
 OptionPanel presents an option title, a message, and a set of option actions to the user.  The message portion of the panel can be augmented with additional components as needed.  This is similar to Swing's JOptionPane in functionality and can be used for quickly presenting info, error, or warning types of messages to the user.  It can also be extended to ask for specific values (say if the message element is enhanced to have a TextField or other selector).
 
 OptionPanelState provides modal option panel support where the option panel is the only thing that can receive mouse/touch input until closed.  Simply add this once to the state manager and the app can easily present modal messages to the user using the convenience show() and showError() methods.
 
-[See also: _OptionPanel javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/OptionPanel.html)
-[See also: _OptionPanelState javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/OptionPanelState.html)
+See also: [_OptionPanel javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/OptionPanel.html) and: [_OptionPanelState javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/OptionPanelState.html)
 
 ## ActionButton (proto)
 Extends Button to wrap an Action object.  Actions are 'command' objects (in the 'Command Pattern' sense) that additional provide observable properties for name, icon, etc..  This is convenient for code that wants to fully define some application function without worrying about how it will be used or displayed.  The same Action can be used in multiple Buttons and so it's also a convenient way to have commands that can alter their own button's state even when shared across multiple Buttons.  For example, an Action that appears in a menu might have both icon and state while an Action that appears in a toolbar might only have icon.  If they share the same Action object then changing the icon on the action would change it in both places in the user interface.
