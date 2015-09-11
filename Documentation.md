@@ -151,7 +151,7 @@ For styling, each nested element's style element ID is based on the element ID u
 ## ProgressBar
 Presents a changing progress value as a bar that fills as the value reaches 100% of some bounded range.  The component can also optionally display the value itself and/or other text super-imposed over the progress bar.
 
-![Progress](http://i.imgur.com/fWGlcHT.png)
+![Progress](http://i.imgur.com/fWGlcHT.png)  
 _Example of ProgressBar with a message using the 'glass' style._
 
 The progress value can be set directly on the ProgressBar which internally keeps a RangedValueModel.  Alternately, callers are free to provide their own RangedValueModel as appropriate.
