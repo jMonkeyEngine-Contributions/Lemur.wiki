@@ -121,14 +121,18 @@ Properties:
 # Composite GUI Elements
 These are documented separately because they compose a set of elements together to form a more complex element.  Typically, these use only the previously documented [Base Elements](#base-element-class-hierarchy).  The documentation here will differ a little since it will also notate what the style element IDs are for the children as that becomes extremely important when tweaking custom styles.
 
+In most cases, the composite elements also provide direct access to their children for direct configuration when styling is not enough or isn't desired.  See the javadoc for child getters as they are not documented here.
+
 ## Slider
 Presents an adjustable value to the user as a sliding button with increment/decrement buttons at each end.  The slider can either by x-axis aligned or y-axis aligned.  (Z-axis alignment is not yet supported.)
+
+The slider gets the value it displays by watching a RangedValueModel object and sets edited values by setting them back to that model.  DefaultRangedValueModel provides default support for the observability required but developers are free to write their own RangedValueModel implementation that directly talks to their data model objects if necessary.
 
 Properties:
 * **model**: The RangedValueModel object that provides access to the value that the slider displays/edits.  The default value is a DefaultRangedValueModel set from 0 to 100.
 * **delta**: The amount to adjust the value up or down when the increment and decrement buttons are used.
 
-Each nested element's element ID is based on the element ID used when creating the slider, by default this is "slider".  The relative IDs are as follows:
+For styling, each nested element's style element ID is based on the element ID used when creating the slider.  By default this is "slider".  The relative IDs are as follows:
 * **.up.button**: In y-axis orientation, this is the increment button.
 * **.down.button**: In y-axis orientation, this is the decrement button.
 * **.left.button**: In x-axis orientation, this is the decrement button.
@@ -137,6 +141,21 @@ Each nested element's element ID is based on the element ID used when creating t
 * **.range**: The background of the area between the increment and decrement buttons.
 
 ## ProgressBar
+Presents a changing progress value as a bar that fills as the value reaches 100% of some bounded range.  The component can also optionally display the value itself and/or other text super-imposed over the progress bar.
+
+The progress value can be set directly on the ProgressBar which internally keeps a RangedValueModel.  Alternately, callers are free to provide their own RangedValueModel as appropriate.
+
+Properties:
+* **progressPercent**: The progress value as a value between 0 and 1.0. This delegates directly to the ProgressBar's RangedValueModel.
+* **progressValue**: The raw value relative to the range.  This delegates directly to the ProgressBar's RangedValueModel.
+* **model**: The RangedValueModel that the progress bar uses as a display value.  Defaults to a DefaultRangedValueModel set for 0 to 100.
+* **message**: The text that is displayed over the progess area.
+
+For styling, each nested element's style element ID is based on the element ID used when creating the slider.  By default this is "progress".  The relative IDs are as follows:
+* **.container**: The actual style element ID of the progress bar itself.  Note: it is not a Container but a Panel the name is semantic with respect to it's relationship to the other child elements.
+* **.label**: The label that displays the progress message.
+* **.value**: The Panel that grows/shrinks to show the progress value within the .container.
+
 ## TabbedPanel
 ## RollupPanel
 
