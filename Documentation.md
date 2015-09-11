@@ -119,8 +119,23 @@ Properties:
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/TextField.html)
 
 # Composite GUI Elements
+These are documented separately because they compose a set of elements together to form a more complex element.  Typically, these use only the previously documented [Base Elements](#base-element-class-hierarchy).  The documentation here will differ a little since it will also notate what the style element IDs are for the children as that becomes extremely important when tweaking custom styles.
 
 ## Slider
+Presents an adjustable value to the user as a sliding button with increment/decrement buttons at each end.  The slider can either by x-axis aligned or y-axis aligned.  (Z-axis alignment is not yet supported.)
+
+Each nested element's element ID is based on the element ID used when creating the slider, by default this is "slider".  The relative IDs are as follows:
+* .up.button: In y-axis orientation, this is the increment button.
+* .down.button: In y-axis orientation, this is the decrement button.
+* .left.button: In x-axis orientation, this is the decrement button.
+* .right.button: In x-axis orientation, this is the increment button.
+* .thumb.button: The button that slides to change the value.
+* .range: The background of the area between the increment and decrement buttons.
+
+Properties:
+* model: The RangedValueModel object that provides access to the value that the slider displays/edits.  The default value is a DefaultRangedValueModel set from 0 to 100.
+* delta: The amount to adjust the value up or down when the increment and decrement buttons are used.
+
 ## ProgressBar
 ## TabbedPanel
 ## RollupPanel
