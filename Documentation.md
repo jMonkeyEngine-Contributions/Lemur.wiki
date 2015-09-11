@@ -129,7 +129,7 @@ In most cases, the composite elements also provide direct access to their childr
 ## Slider
 Presents an adjustable value to the user as a sliding button with increment/decrement buttons at each end.  The slider can either by x-axis aligned or y-axis aligned.  (Z-axis alignment is not yet supported.)
 
-![Sliders](http://i.imgur.com/w0PMQL8.png)  
+![Sliders](http://i.imgur.com/Zzuf7l6.png)  
 _Example of x-axis and y-axis sliders in 'glass' style_
 
 The slider gets the value it displays by watching a RangedValueModel object and sets edited values by setting them back to that model.  DefaultRangedValueModel provides default support for the observability required but developers are free to write their own RangedValueModel implementation that directly talks to their data model objects if necessary.
