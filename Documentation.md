@@ -58,7 +58,7 @@ So all GUI elements are positioned by their upper left corner and their size cau
 
 ### Base Element Class Hierarchy
 
-![Class Hierarchy](http://i.imgur.com/6lphpl1.png)
+![Class Hierarchy](http://i.imgur.com/gM8Meis.png)
 
 ## Panel 
 This the base class for all of the standard GUI elements.  It supports the following properties (thus all other components also support these properties):
