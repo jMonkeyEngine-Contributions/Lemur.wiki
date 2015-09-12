@@ -3,30 +3,4 @@ apply from:'./gradle-plugins/markdown-toc.gradle'
 
 
 
-task list << {
-    File srcDir
 
-    // Create a file collection using a closure
-    def collection = files { srcDir.listFiles() }
-
-    srcDir = file('.')
-    println "Contents of $srcDir.name"
-    collection.collect { relativePath(it) }.sort().each { println it }
-
-    srcDir = file('src2')
-    println "Contents of $srcDir.name"
-    collection.collect { relativePath(it) }.sort().each { println it }
-}
-
-/*
-task toc(type: MarkdownToc) {
-    source file('.')
-//    include '*.md'
-
-    //destDir = new File( reportsDir, "/checkstyle" ) // checkstyleResultsDir
-    //extension = 'html'
-
-    //stylesheetFile = file( 'config/checkstyle/checkstyle-noframes.xsl' )
-}
-
-*/
