@@ -1,4 +1,4 @@
-Table of Contents=================
+# Table of Contents
 * [API Javadoc](Documentation#api-javadoc)
 * [Getting Started](Documentation#getting-started)
 * [Terms](Documentation#terms)
