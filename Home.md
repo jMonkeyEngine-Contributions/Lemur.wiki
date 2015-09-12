@@ -4,5 +4,5 @@ Welcome to the Lemur wiki!
 
 See [Getting Started](https://github.com/jMonkeyEngine-Contributions/Lemur/wiki/Getting-Started) for how to get going.
 
-Under construction.
+See the documentation table of contents to the right.
 
