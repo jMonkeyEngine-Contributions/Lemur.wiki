@@ -1,6 +1,6 @@
 # Table of Contents
 * [Getting Started](Getting-Started)
-* [Organization](Documentation#organization)
+* [Documentation Organization](Documentation#documentation-organization)
 * [Terms](Documentation#terms)
 * [API Javadoc](Documentation#api-javadoc)
 * [Base GUI Elements](Base-GUI-Elements#base-gui-elements)
