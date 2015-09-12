@@ -1,6 +1,6 @@
 Table of Contents=================
-* [API Javadoc](https://github.com/jMonkeyEngine-Contributions/Lemur/wiki/Documentation#api-javadoc)
-* [Getting Started](https://github.com/jMonkeyEngine-Contributions/Lemur/wiki/Documentation#getting-started)
+* [API Javadoc](Documentation#api-javadoc)
+* [Getting Started](Documentation#getting-started)
 * [Terms](https://github.com/jMonkeyEngine-Contributions/Lemur/wiki/Documentation#terms)
 * [GUI Element Overview](https://github.com/jMonkeyEngine-Contributions/Lemur/wiki/GUI-Element-Overview#gui-element-overview)
     * [Positioning and Size](https://github.com/jMonkeyEngine-Contributions/Lemur/wiki/GUI-Element-Overview#positioning-and-size)
