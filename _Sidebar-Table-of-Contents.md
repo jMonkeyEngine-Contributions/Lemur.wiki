@@ -1,8 +1,8 @@
 # Table of Contents
-* [API Javadoc](Documentation#api-javadoc)
-* [Getting Started](Documentation#getting-started)
-* [Terms](Documentation#terms)
 * [Getting Started](Getting-Started)
+* [Organization](Documentation#organization)
+* [Terms](Documentation#terms)
+* [API Javadoc](Documentation#api-javadoc)
 * [Base GUI Elements](Base-GUI-Elements#base-gui-elements)
     * [Overview](Base-GUI-Elements#overview)
         * [Positioning and Size](Base-GUI-Elements#positioning-and-size)
