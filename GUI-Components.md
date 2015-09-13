@@ -28,11 +28,22 @@ This is similar to QuadBackgroundComponent except that it always has a texture a
 ![Nine patch](http://i.imgur.com/7H1LkCq.png)  
 _The reason it's called a 'nine patch'._
 
-Lemur calls it a TBT Quad with is short for 'three-by-three' and is shorter to type than 'NinePatchQuadBackgroundComponent' and more unique than NpQuadBackgroundComponent would be.  A rose by any other name...
+Lemur calls it a TBT Quad which is short for 'Three-By-Three' Quad and is shorter to type than 'NinePatchQuadBackgroundComponent' and more unique than NpQuadBackgroundComponent would be.  A rose by any other name...
 
 Nine patches are useful for UI Element backgrounds because they provide smarter stretching at the borders.
 
 ![Nine Patch Stretching](http://i.imgur.com/IAGa6jz.png)
+
+They can be somewhat tricky to setup but Lemur tries to make it easier.  It's at least easier than manually calculating texture coordinates versus image size versus target size would be.
+
+When creating a TBT Quad, Lemur has reduced the parameters down to imageScale and two corner coordinate values:
+* **imageScale**: defines the scale between visual units and image units.  For example, if the image is 128x128 then a scale of 1 means that on-screen the border widths will be scaled 1:1 to the pixels.  So if the border is 16 image pixels then it will be 16 screen pixels.  If the imageScale is 2 then those same borders would end up as 32 on-screen pixels.
+* **x1, y1**: defines the lower left corner of the center full-stretch area in image pixels.
+* **x2, y2**: defines the upper right corner of the center full-stretch area in image pixels.
+
+The texture image used in the nine-patch example above is the 'com/simsilica/lemur/icons/bevel-quad.png' included in Lemur by default.  It is a 128x128 image and the borders are 8 image pixels wide.  Thus we could create a TBT quad component with the following parameters: imageScale=1, x1=8, y1=8, x2=119, y2=119
+
+If that component is drawn on screen as 100x50 in size then the borders would still be 8 pixels wide but the stretched area would be 84x34 pixels.  If the imageScale is changed to 2 then the borders would be 16 pixels wide and the stretched area would be 52x2.
 
 ### IconComponent
 
