@@ -1,5 +1,17 @@
-<!-- Testing something -->
 # Composite GUI Elements
+<!-- TOC:start -->
+* [Composite GUI Elements](Composite-GUI-Elements#composite-gui-elements)
+    * [Slider](Composite-GUI-Elements#slider)
+    * [ProgressBar](Composite-GUI-Elements#progressbar)
+    * [ListBox (proto)](Composite-GUI-Elements#listbox-proto)
+    * [TabbedPanel](Composite-GUI-Elements#tabbedpanel)
+    * [RollupPanel](Composite-GUI-Elements#rolluppanel)
+    * [GridPanel (proto)](Composite-GUI-Elements#gridpanel-proto)
+    * [OptionPanel and OptionPanelState (proto)](Composite-GUI-Elements#optionpanel-and-optionpanelstate-proto)
+    * [ActionButton (proto)](Composite-GUI-Elements#actionbutton-proto)
+
+<!-- TOC:end -->
+
 These are documented separately because these elements compose a set of child elements together to form a more complex UI element.  Typically, these use only the previously documented [Base Elements](#base-element-class-hierarchy).  The documentation here will differ a little since it will also note what the style element IDs are for the children as that becomes extremely important when tweaking custom styles.
 
 In most cases, the composite elements also provide direct access to their children for direct configuration when styling is not enough or isn't desired.  See the element-specific javadoc for child getters as they are not documented here.

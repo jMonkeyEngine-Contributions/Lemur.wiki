@@ -1,4 +1,16 @@
 # Base GUI Elements
+<!-- TOC:start -->
+* [Base GUI Elements](Base-GUI-Elements#base-gui-elements)
+    * [Overview](Base-GUI-Elements#overview)
+        * [Positioning and Size](Base-GUI-Elements#positioning-and-size)
+        * [Base Element Class Hierarchy](Base-GUI-Elements#base-element-class-hierarchy)
+    * [Panel ](Base-GUI-Elements#panel)
+    * [Container](Base-GUI-Elements#container)
+    * [Label](Base-GUI-Elements#label)
+    * [Button](Base-GUI-Elements#button)
+    * [TextField](Base-GUI-Elements#textfield)
+
+<!-- TOC:end -->
 
 The main Lemur set of GUI elements is organized as a simple class hierarchy extending JME's Spatial but this is mostly for convenience.  Each Spatial subclass is simply a setup of a regular spatial that provides setters/getters for GUI element attributes as well as convenience constructors.  Underneath, it's just a Spatial with a GuiControl.  GuiControl is what gives it the component stack and parent/child relationships necessary for layouts.  All of these GUI elements attempt to be a 'best practice' example of how to use the underlying Lemur modules to make new GUI elements.  It's probably worth studying the code if you ever intend to write your own elements.
 
