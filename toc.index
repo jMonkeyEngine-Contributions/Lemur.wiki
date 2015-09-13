@@ -2,7 +2,7 @@ Getting-Started:0
 Documentation:1
 Base-GUI-Elements
 Composite-GUI-Elements
-Base-Components
+GUI-Components:2
 Styling
 Creating-Custom-GUI-Elements
 Creating-Custom-Components
