@@ -36,6 +36,8 @@ Properties:
 * **margin**: a margin that controls how much size the next component in the stack gets.  For example, a GUI element that is size 100x100 and has a QuadBackgroundComponent for its 'border' layer and a 5,5 margin would render the 'background' layer at 90x90 with a 5,5 x/y offset.
 * **zOffset**: the z-size of the quad.  Useful when layering to create slight stand-offs for subsequent layers.
 
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/component/QuadBackgroundComponent.html)
+
 ### TbtQuadBackgroundComponent
 This is similar to QuadBackgroundComponent except that it always has a texture and it implements 9-patch style stretching. 
 
@@ -68,6 +70,7 @@ Properties:
 * **margin**: a margin that controls how much size the next component in the stack gets.  For example, a GUI element that is size 100x100 and has a TbtQuadBackgroundComponent for its 'border' layer and a 5,5 margin would render the 'background' layer at 90x90 with a 5,5 x/y offset.  By default, TbtQuadBackgroundComponent will use the x1,y1 creation values as the margin.
 * **zOffset**: the z-size of the quad.  Useful when layering to create slight stand-offs for subsequent layers.
 
+[See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/component/TbtQuadBackgroundComponent.html)
 
 ### IconComponent
 
