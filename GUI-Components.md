@@ -61,6 +61,14 @@ If that component is drawn on screen as 100x50 in size then the borders would st
 
 As with QuadBackgroundComponent, the TbtQuadBackgroundComponent can create either a lit or an unlit quad depending on the options specified when created.  There is currently no way to change this option once the component has been created.  Being 'lit' means that the quad will use Lighting.j3md and have proper normals.
 
+Properties:
+* **color**: the color of the quad.  If there is a texture then this will be combined with the texture.
+* **alpha**: the overall alpha of the quad.  This is multiplied by whatever alpha is in the color value.
+* **texture**: the texture that is applied to the quad.
+* **margin**: a margin that controls how much size the next component in the stack gets.  For example, a GUI element that is size 100x100 and has a TbtQuadBackgroundComponent for its 'border' layer and a 5,5 margin would render the 'background' layer at 90x90 with a 5,5 x/y offset.  By default, TbtQuadBackgroundComponent will use the x1,y1 creation values as the margin.
+* **zOffset**: the z-size of the quad.  Useful when layering to create slight stand-offs for subsequent layers.
+
+
 ### IconComponent
 
 ### DynamicInsetsComponent
