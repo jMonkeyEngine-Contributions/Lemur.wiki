@@ -28,6 +28,12 @@ This is similar to QuadBackgroundComponent except that it always has a texture a
 ![Nine patch](http://i.imgur.com/7H1LkCq.png)  
 Why it's called a 'nine patch'.
 
+Lemur calls it a TBT Quad with is short for 'three-by-three' and is shorter to type than 'NinePatchQuadBackgroundComponent' and more unique than NpQuadBackgroundComponent would be.  A rose by any other name...
+
+Nine patches are useful for UI Element backgrounds because they provide smarter stretching at the borders.
+
+![Nine Patch Stretching](http://i.imgur.com/IAGa6jz.png)
+
 ### IconComponent
 
 ### DynamicInsetsComponent
