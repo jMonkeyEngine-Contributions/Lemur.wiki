@@ -106,7 +106,7 @@ class MarkdownToc extends SourceTask {
             fullResults.each {
                 pageTOC += it + '\n';
             }
-            pageTOC += '<!-- TOC:end -->';            
+            pageTOC += '\n<!-- TOC:end -->';            
             def newContents = contents.replaceAll('(?s)<!-- TOC:start -->.*<!-- TOC:end -->', pageTOC);
             
             if( newContents != contents ) {
