@@ -2,6 +2,7 @@
 GUI Elements are constructed from a stack of GUI Components that implement the [GuiComponent](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/core/GuiComponent.html) interface.  The stacks are composed in a way where each layer acts as a kind of 'decorator' for the next layer (from bottom up).
 
 For example, a Button is built from several different possible layers and the application can change any of these layers.
+
 ![Button Breakout](http://i.imgur.com/7iyOVuy.png)
 
 Therefore, to understand how to tweak a GUI element to get a specific look, it is necessary to understand the GUI components that Lemur provides.  Or to know how to [write your own](Creating-Custom-Components#creating-custom-components).
@@ -23,6 +24,9 @@ Properties:
 
 ### TbtQuadBackgroundComponent
 This is similar to QuadBackgroundComponent except that it always has a texture and it implements 9-patch style stretching. 
+
+![Nine patch](http://i.imgur.com/7H1LkCq.png)  
+Why it's called a 'nine patch'.
 
 ### IconComponent
 
