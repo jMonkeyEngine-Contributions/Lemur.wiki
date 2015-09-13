@@ -13,9 +13,9 @@
 
 <!-- TOC:end -->
 
-GUI Elements are constructed from a stack of GUI Components that implement the [GuiComponent](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/core/GuiComponent.html) interface.  The stacks are composed in a way where each layer acts as a kind of 'decorator' for the next layer (from bottom up).
+[GUI Elements](Base-GUI-Elements#base-gui-elements) are constructed from a stack of GUI Components that implement the [GuiComponent](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/core/GuiComponent.html) interface.  The stacks are composed in a way where each layer acts as a kind of 'decorator' for the next layer (from bottom up).
 
-For example, a Button is built from several different possible layers and the application can change any of these layers.
+For example, a [Button](Base-GUI-Elements#button) is built from several different possible layers and the application can change any of these layers.
 
 ![Button Breakout](http://i.imgur.com/7iyOVuy.png)
 
