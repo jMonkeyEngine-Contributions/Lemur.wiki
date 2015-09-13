@@ -26,7 +26,7 @@ Properties:
 This is similar to QuadBackgroundComponent except that it always has a texture and it implements 9-patch style stretching. 
 
 ![Nine patch](http://i.imgur.com/7H1LkCq.png)  
-Why it's called a 'nine patch'.
+_The reason it's called a 'nine patch'._
 
 Lemur calls it a TBT Quad with is short for 'three-by-three' and is shorter to type than 'NinePatchQuadBackgroundComponent' and more unique than NpQuadBackgroundComponent would be.  A rose by any other name...
 
