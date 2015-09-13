@@ -13,7 +13,7 @@ This component renders a simple colored or textured 2D quad that shrinks/expands
 
 The quad is currently always rendered in the x/y plane.
 
-QuadBackgroundComponent can create either a lit or an unlit quad depending on the options specified when created.  There is currently no way to change this option once the component has been created.
+QuadBackgroundComponent can create either a lit or an unlit quad depending on the options specified when created.  There is currently no way to change this option once the component has been created.  Being 'lit' means that the quad will use Lighting.j3md and have proper normals.
 
 Properties:
 * **color**: the color of the quad.  If there is a texture then this will be combined with the texture.
@@ -44,6 +44,8 @@ When creating a TBT Quad, Lemur has reduced the parameters down to imageScale an
 The texture image used in the nine-patch example above is the 'com/simsilica/lemur/icons/bevel-quad.png' included in Lemur by default.  It is a 128x128 image and the borders are 8 image pixels wide.  Thus we could create a TBT quad component with the following parameters: imageScale=1, x1=8, y1=8, x2=119, y2=119
 
 If that component is drawn on screen as 100x50 in size then the borders would still be 8 pixels wide but the stretched area would be 84x34 pixels.  If the imageScale is changed to 2 then the borders would be 16 pixels wide and the stretched area would be 52x2.
+
+As with QuadBackgroundComponent, the TbtQuadBackgroundComponent can create either a lit or an unlit quad depending on the options specified when created.  There is currently no way to change this option once the component has been created.  Being 'lit' means that the quad will use Lighting.j3md and have proper normals.
 
 ### IconComponent
 
