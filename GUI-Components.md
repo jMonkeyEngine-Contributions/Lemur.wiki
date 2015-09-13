@@ -10,6 +10,7 @@
         * [InsetsComponent](GUI-Components#insetscomponent)
         * [TextComponent](GUI-Components#textcomponent)
         * [TextEntryComponent](GUI-Components#textentrycomponent)
+
 <!-- TOC:end -->
 
 GUI Elements are constructed from a stack of GUI Components that implement the [GuiComponent](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/core/GuiComponent.html) interface.  The stacks are composed in a way where each layer acts as a kind of 'decorator' for the next layer (from bottom up).
