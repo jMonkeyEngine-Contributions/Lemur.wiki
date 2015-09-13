@@ -71,9 +71,15 @@ class MarkdownToc extends SourceTask {
         }
         
         int lastDepth = 0;
+        boolean includeTOC = false;
         
         def results = []
+        def fullResults = []
         new File(file + ".md").eachLine {
+        
+            if( it.indexOf('<!-- TOC:start -->') >= 0 ) {
+                includeTOC = true;
+            }
             if( !it.startsWith('#') ) {
                 return;
             }
@@ -83,15 +89,30 @@ class MarkdownToc extends SourceTask {
             if( level > lastDepth + 1 ) {
                 level = lastDepth + 1;
             }
-            if( level > depth ) {
-                return;
-            }
             lastDepth = level;
             stripped = stripped.replaceAll("-+\$", ""); 
             //println "line:" + it + "  parts:" + parts + "  stripped:" + stripped
             //println "Entry:" + stripped + " level:" + level
+    
+            if( level <= depth ) {            
+                results += toEntry(level - 1, parts[2], file + '#' + stripped)
+            }
+            fullResults += toEntry(level - 1, parts[2], file + '#' + stripped)  
+        }
+ 
+        if( includeTOC ) {
+            def contents = new File(file + ".md").text;                 
+            def pageTOC = '<!-- TOC:start -->\n';
+            fullResults.each {
+                pageTOC += it + '\n';
+            }
+            pageTOC += '<!-- TOC:end -->';            
+            def newContents = contents.replaceAll('(?s)<!-- TOC:start -->.*<!-- TOC:end -->', pageTOC);
             
-            results += toEntry(level - 1, parts[2], file + '#' + stripped) 
+            if( newContents != contents ) {
+                println "Writing new TOC'ed version of:" + file
+                new File(file + ".md").write newContents;
+            }                       
         }
         
         return results
