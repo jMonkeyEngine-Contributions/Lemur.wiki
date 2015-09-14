@@ -69,6 +69,19 @@ This section really assumes that you are already familiar with the concepts desc
 To setup styles in code, first obtain the Attributes object for a particular selector pattern.  Once the Attributes object is obtained, simply set any attribute values.  Cloneable values will automatically be cloned when applied to a particular target.  This allows more complex objects like GuiComponents to be set as style attributes without worry about state being shared.
 
 The following example mirrors the simplified example in the [Precedence](Styling#precedence) section.
+```
+Styles styles = GuiGlobals.getInstance().getStyles();
+Attributes attrs;
+attrs = styles.selector("glass");
+attrs.set("fontSize", 14);
+
+attrs = styles.selector("button", "glass");
+attrs.set("color", new ColorRGBA(0.5f, 0.75f, 0.75f, 0.85f));
+
+attrs = styles.selector("slider", "button", "glass");
+attrs.set("fontSize", 10);
+```
 
 ## Using the Style Language
 
+## Style Resources
