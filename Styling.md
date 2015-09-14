@@ -87,7 +87,7 @@ Attributes attrs;
 attrs = styles.selector("glass");
 attrs.set("fontSize", 14);
 
-QuadBackgroundComponent bg = new QuadBackgroundComponent(ColorRGBA.green);
+QuadBackgroundComponent bg = new QuadBackgroundComponent(new ColorRGBA(0, 1, 0, 1));
 attrs = styles.selector("button", "glass");
 attrs.set("color", new ColorRGBA(0.5f, 0.75f, 0.75f, 0.85f));
 attrs.set("background", bg);
@@ -99,5 +99,31 @@ attrs.set("font", font);
 ```
 
 ## Using the Style Language
+If the groovy jar (groovy-all-version.jar) is in the dependencies for the project then an application can use the built-in styling language.  This styling language extends groovy to provide an experience more like CSS and includes some nice built-in functions as well.
+
+Following is a styling example that mirrors the one in the [Setting Up Styles in Code](#setting-up-styles-in-code) section:
+```
+import com.simsilica.component.*;
+
+selector('glass') {
+    fontSize = 20
+}
+selector('button', 'glass') {
+    background = new QuadBackgroundComponent(color(0, 1, 0, 1))
+    color = color(0.5, 0.75, 0.75, 0.85)
+}
+selector('slider', 'button', 'glass') {
+    fontSize = 10
+    font = font('myFont.fnt')
+}
+```
+
+Clearly it's much less verbose and to the point.  Also, by using the styling language it allows an application to easily take advantage of the support for auto-loading [Style Resources](#style-resources).
+
+### Built-in Functions
+This list is enhanced all the time but here are the current set of built-in functions:
+* **font(name)**: loads a font file from the AssetManager.
+* **texture(name)**: loads a texture from the AssetManager.
+* **texture(args)**: loads a texture from the AssetManager and applies any specified attributes post-loading.  The built in parameters are 'name' and 'generateMips' that are used to actually load the texture.  After that, any standard JME texture property can be set through these args.  For example: `texture([name:"textures/myTexture.png", generateMips:false, wrap:WrapMode.Repeat])`
 
 ## Style Resources
