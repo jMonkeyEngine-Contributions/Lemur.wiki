@@ -1,7 +1,7 @@
 # Modules
 <!-- TOC:start -->
 * [Modules](Modules#modules)
-    * [Mouse/Touch Handling](Modules#mouse-touch-handling)
+    * [Mouse and Touch Handling](Modules#mouse-and-touch-handling)
         * [Mouse Events versus Cursor Events](Modules#mouse-events-versus-cursor-events)
         * [Direct Usage](Modules#direct-usage)
         * [Target Versus Capture](Modules#target-versus-capture)
