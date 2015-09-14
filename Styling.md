@@ -123,7 +123,11 @@ Clearly it's much less verbose and to the point.  Also, by using the styling lan
 ### Built-in Functions
 This list is enhanced all the time but here are the current set of built-in functions:
 * **font(name)**: loads a font file from the AssetManager.
+* **color(r, g, b, a)**: creates a new ColorRGBA using the specified values.
 * **texture(name)**: loads a texture from the AssetManager.
-* **texture(args)**: loads a texture from the AssetManager and applies any specified attributes post-loading.  The built in parameters are 'name' and 'generateMips' that are used to actually load the texture.  After that, any standard JME texture property can be set through these args.  For example: `texture([name:"textures/myTexture.png", generateMips:false, wrap:WrapMode.Repeat])`
+* **texture(args)**: loads a texture from the AssetManager and applies any specified attributes post-loading.  The built in parameters are 'name' and 'generateMips' that are used to actually load the texture.  After that, any standard JME texture property can be set through these args.  For example:  
+ `texture([name:"textures/myTexture.png", generateMips:false, wrap:WrapMode.Repeat])`
+* **vec3(x,y,z)**: creates a Vector3f object from the specified x,y,z values.
+* **vec2(x,y)**: creates a Vector2f object from the specified x,y values.
 
 ## Style Resources
