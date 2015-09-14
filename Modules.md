@@ -17,7 +17,7 @@ Lemur is built on top of many sub-modules, each of which can be used on its own 
 
 ![Module Overview](http://i.imgur.com/Q7OYlBn.png)
 
-## Mouse/Touch Handling
+## Mouse and Touch Handling
 Mouse and touch events can be handled by the [MouseAppState](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/event/MouseAppState.html) and [TouchAppState](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/event/TouchAppState.html) (respectively).  These can be setup with a list of scene roots to perform picking against and various mouse and cursor events will be delivered to any picked Spatial that has a [MouseEventControl](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/event/MouseEventControl.html) or [CursorEventControl](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/event/CursorEventControl.html).
 
 Most applications will pick one app state or the other depending on environment; MouseAppState for desktop and TouchAppState for mobile, for example.  The two can be used in conjunction if a system supports both types of events (for example, a desktop computer with a touch screen or a tablet with a mouse).
