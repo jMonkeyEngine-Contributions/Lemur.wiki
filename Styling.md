@@ -31,6 +31,18 @@ The next simplest selector applies to any element with the specified elementId a
 **selector(parentId, elementId, styleName)**
 This is the most advanced and allows a style to only apply to a particular elementId and styleName if it is 'contained' in a particular parentId.  'Contained' in this case means that the full elementId has the parentId somewhere earlier in its value.  In other words, you can think of it like parentId.*.elementId.  For example, selector("slider", "button", "glass") would match all of a Slider element's buttons, including: "slider.thumb.button", "slider.up.button", "slider.down.button", "slider.left.button", and so on.
 
+### Attributes
+When setting up styles, attributes can be any name the caller wishes but when styles are applied the will only match with element properties that have been properly annotated.  The particular name of a styled attribute matches the setter name by convention but it need not.  It's always best to check the annotations in the javadoc for a particular element's properties when in doubt.
+
+Example javadoc: [Panel.setBackground()](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Panel.html#setBackground(com.simsilica.lemur.core.GuiComponent)
+
+>    setBackground 
+>---------------
+>    @StyleAttribute(value="background", lookupDefault=false)  
+>    public void setBackground(GuiComponent bg)|
+
+
+
 ### Precedence
 This is the tricky part to predict sometimes but generally the styling library tries to have the 'most specific' styling override the more general styling.  Meaning that a selector for "button" is more general than a selector for "thumb.button" which is more general than a selector for "slider.thumb.button".  It gets more complicated for containment selectors but the general idea holds true.  Longer matching segments mean 'more specific', especially if they are in the tail.  For really complicated styling needs, it might be necessary to turn on trace logging for the styler just to see how they are applied.  Else, just go ahead and be more specific in the styling definition and rely on cascading less in some ambiguous looking case.
 
@@ -68,18 +80,22 @@ This section really assumes that you are already familiar with the concepts desc
 
 To setup styles in code, first obtain the Attributes object for a particular selector pattern.  Once the Attributes object is obtained, simply set any attribute values.  Cloneable values will automatically be cloned when applied to a particular target.  This allows more complex objects like GuiComponents to be set as style attributes without worry about state being shared.
 
-The following example mirrors the simplified example in the [Precedence](Styling#precedence) section.
-```
+The following example mirrors the simplified example in the [Precedence](Styling#precedence) section with a few enhancements to show more advanced objects like fonts and components:
+```Java
 Styles styles = GuiGlobals.getInstance().getStyles();
 Attributes attrs;
 attrs = styles.selector("glass");
 attrs.set("fontSize", 14);
 
+QuadBackgroundComponent bg = new QuadBackgroundComponent(ColorRGBA.green);
 attrs = styles.selector("button", "glass");
 attrs.set("color", new ColorRGBA(0.5f, 0.75f, 0.75f, 0.85f));
+attrs.set("background", bg);
 
+BitmapFont font = assetManager.loadFont("myFont.fnt");
 attrs = styles.selector("slider", "button", "glass");
 attrs.set("fontSize", 10);
+attrs.set("font", font);
 ```
 
 ## Using the Style Language
