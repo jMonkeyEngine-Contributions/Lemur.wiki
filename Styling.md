@@ -8,7 +8,7 @@ An element's style is defined by both its 'element ID' as well as its 'style nam
 
 CSS-like but different.  Cascading style sheets have a similar concept of inheritance or containment but in the case of CSS this is based on page layout.  A style can apply to all paragraphs or paragraphs only under a particular class of 'div' and so on.  In Lemur, style is applied before the element has even been added to a GUI and so the cascading is based directly on the element ID and its dotted sub-parts.
 
-_Note: Lemur's default GUI Elements adopt Swing's concept of "insets" rather that CSS's concept of "insets".  To those familiar with CSS, margins and insets will seem backwards.  "Insets" define how much space a GUI element has around it within its parent layout.  "Margin" defines how much space a GUI element has inside its own border/background layer._
+>_Note: Lemur's default GUI Elements adopt Swing's concept of "**insets**" and "**magins**" rather that CSS's concept of these values.  To those familiar with CSS, margins and insets will seem backwards.  "Insets" define how much space a GUI element has around it within its parent layout.  "Margin" defines how much space a GUI element has inside its own border/background layer._
 
 ### Element IDs
 An element ID defines a GUI elements place in the style hierarchy.  Whether it's just a "button" or it's a "slider.thumb.button" or a "megaSlider.thumb.button" or just a "menu.button", each of these things might require different style attributes while inheriting some common attributes from the regular "button" style.
