@@ -166,10 +166,10 @@ For example:
 BaseStyles.loadGlassStyle();
 ```
 ...is really just shorthand for:  
-```
+```Java
 BaseStyles.loadStyleResources("com/simsilica/lemur/style/base/glass-styles.groovy");
 ```
 
-If an application creates their own `com/simsilica/lemur/style/base/glass-styles.groovy` file then that file will be loaded, too, and augment/replace anything in the Lemur default styling.  (_In fact, this is what the LemurProto library does to add additional styling for the prototype GUI elements._)
+If an application creates their own `com/simsilica/lemur/style/base/glass-styles.groovy` file (_note: path must match exactly_) then that file will be loaded, too, and augment/replace anything in the Lemur default styling.  (_In fact, this is what the LemurProto library does to add additional styling for the prototype GUI elements._)
 
 This is generally the best/easiest way to define a style and load it.
