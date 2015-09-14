@@ -28,6 +28,7 @@
     * [Concepts](Styling#concepts)
     * [Setting Up Styles in Code](Styling#setting-up-styles-in-code)
     * [Using the Style Language](Styling#using-the-style-language)
+    * [Style Resources](Styling#style-resources)
 * [Creating Custom GUI Elements](Creating-Custom-GUI-Elements#creating-custom-gui-elements)
 * [Creating Custom Components](Creating-Custom-Components#creating-custom-components)
 * [Modules](Modules#modules)
