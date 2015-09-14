@@ -161,7 +161,7 @@ Within the style library is a way to easily load and extend a style using class 
 
 The built-in styles use this same mechanism, so it's easy to extend even the built in styles.
 
-For example:
+For example:  
 `BaseStyles.loadGlassStyle();`  
 ...is really just shorthand for:  
 `BaseStyles.loadStyleResources("com/simsilica/lemur/style/base/glass-styles.groovy");`
