@@ -1,4 +1,7 @@
 # Styling
+<!-- TOC:start -->
+<!-- TOC:end -->
+
 Lemur uses an advanced styling system that is similar in concept to web page cascading style sheets.  GUI element attributes can be inherited from more general styling information or element-specific styling can override the more general styling.
 
 For a custom GUI element to support styling its simply a matter of annotating the appropriate set methods with [StyleAttribute](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/style/StyleAttribute.html) annotations and then making sure to call styles.applyStyles() during construction.
@@ -130,4 +133,25 @@ This list is enhanced all the time but here are the current set of built-in func
 * **vec3(x,y,z)**: creates a Vector3f object from the specified x,y,z values.
 * **vec2(x,y)**: creates a Vector2f object from the specified x,y values.
 
+### Usage
+To directly load your own style, use one of the loadStyle() methods on StyleLoader.
+```Java
+new StyleLoader().loadStyle(styleFile.toString(), new FileReader(styleFile));
+```
+
+...or set your style up as a class resource (or asset) and use the BaseStyles class to load it.
+```Java
+BaseStyles.loadStyleResources("styles/myCoolStyle.groovy");
+```
+
 ## Style Resources
+Within the style library is a way to easily load and extend a style using class resource files.  Applications can easily embed their style files directly in their jar or in their assets directory and then load them with the [BaseStyles](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/style/BaseStyles.html) class the same way Lemur supports its own default built-in styles.  All instances of a particular style resource are loaded and combined, thus it is easy to provide a base style in a library and extend or change just parts of it for a particular application.
+
+The built-in styles use this same mechanism, so it's easy to extend even the built in styles.
+
+For example:
+`BaseStyles.loadGlassStyle();`
+...is really just shorthand for:
+`BaseStyles.loadStyleResources("com/simsilica/lemur/style/base/glass-styles.groovy");`
+
+If an application creates their own com/simsilica/lemur/style/base/glass-styles.groovy file then that file will be loaded, too, and augment/replace anything in the Lemur default styling.  (_In fact, this is what the LemurProto library does to add additional styling for the prototype GUI elements._)
