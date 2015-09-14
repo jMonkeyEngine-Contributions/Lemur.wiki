@@ -8,6 +8,8 @@ An element's style is defined by both its 'element ID' as well as its 'style nam
 
 CSS-like but different.  Cascading style sheets have a similar concept of inheritance or containment but in the case of CSS this is based on page layout.  A style can apply to all paragraphs or paragraphs only under a particular class of 'div' and so on.  In Lemur, style is applied before the element has even been added to a GUI and so the cascading is based directly on the element ID and its dotted sub-parts.
 
+_Note: Lemur's default GUI Elements adopt Swing's concept of "insets" rather that CSS's concept of "insets".  To those familiar with CSS, margins and insets will seem backwards.  "Insets" define how much space a GUI element has around it within its parent layout.  "Margin" defines how much space a GUI element has inside its own border/background layer._
+
 ### Element IDs
 An element ID defines a GUI elements place in the style hierarchy.  Whether it's just a "button" or it's a "slider.thumb.button" or a "megaSlider.thumb.button" or just a "menu.button", each of these things might require different style attributes while inheriting some common attributes from the regular "button" style.
 
@@ -62,6 +64,11 @@ ElementId("slider.thumb.button")
 ..and hopefully you can start to see the flexibility.
 
 ## Setting Up Styles in Code
+This section really assumes that you are already familiar with the concepts described above.  If you've managed to skip that then there is much of this that won't make any sense and it's recommended that you skim it at least.
+
+To setup styles in code, first obtain the Attributes object for a particular selector pattern.  Once the Attributes object is obtained, simply set any attribute values.  Cloneable values will automatically be cloned when applied to a particular target.  This allows more complex objects like GuiComponents to be set as style attributes without worry about state being shared.
+
+The following example mirrors the simplified example in the [Precedence](Styling#precedence) section.
 
 ## Using the Style Language
 
