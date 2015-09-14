@@ -1,5 +1,17 @@
 # Styling
 <!-- TOC:start -->
+* [Styling](Styling#styling)
+    * [Concepts](Styling#concepts)
+        * [Element IDs](Styling#element-ids)
+        * [Selectors](Styling#selectors)
+        * [Attributes](Styling#attributes)
+        * [Precedence](Styling#precedence)
+    * [Setting Up Styles in Code](Styling#setting-up-styles-in-code)
+    * [Using the Style Language](Styling#using-the-style-language)
+        * [Built-in Functions](Styling#built-in-functions)
+        * [Usage](Styling#usage)
+    * [Style Resources](Styling#style-resources)
+
 <!-- TOC:end -->
 
 Lemur uses an advanced styling system that is similar in concept to web page cascading style sheets.  GUI element attributes can be inherited from more general styling information or element-specific styling can override the more general styling.
