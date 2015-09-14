@@ -1,5 +1,16 @@
 # Modules
 <!-- TOC:start -->
+* [Modules](Modules#modules)
+    * [Mouse/Touch Handling](Modules#mouse-touch-handling)
+        * [Mouse Events versus Cursor Events](Modules#mouse-events-versus-cursor-events)
+        * [Direct Usage](Modules#direct-usage)
+        * [Target Versus Capture](Modules#target-versus-capture)
+    * [InputMapper](Modules#inputmapper)
+    * [Style Support](Modules#style-support)
+    * [Mesh Library](Modules#mesh-library)
+    * [Versioned Objects](Modules#versioned-objects)
+    * [Focus Management](Modules#focus-management)
+
 <!-- TOC:end -->
 
 Lemur is built on top of many sub-modules, each of which can be used on its own without the rest of the GUI elements or other parts.  Any one of these are useful utilities on their own but can also be combined as needed.  This section documents these modules and how to set them up on their own.  It will also briefly discuss how and where default Lemur sets them up.
