@@ -22,6 +22,8 @@ Mouse and touch events can be handled by the [MouseAppState](http://jmonkeyengin
 
 Most applications will pick one app state or the other depending on environment; MouseAppState for desktop and TouchAppState for mobile, for example.  The two can be used in conjunction if a system supports both types of events (for example, a desktop computer with a touch screen or a tablet with a mouse).
 
+For touch events, multitouch is support if the platform supports it (example: mobile devices) and the state of each finger is tracked separately for enter/exit events, drag/release, etc..  This means without any special handling, things like multiple sliders can be dragged simultaneously with multiple fingers.
+
 ### Mouse Events versus Cursor Events
 In JME, there are already MouseEvent and MouseButtonEvent classes and these were reused for mouse event delivery to MouseEventControls.  However, often it is useful for the event listeners to know more about the event.  MouseEvent only has things like screen position and won't include anything about the 3D click location or even the viewport that was used for picking.  CursorEvent remedies this by including this extra information.
 
