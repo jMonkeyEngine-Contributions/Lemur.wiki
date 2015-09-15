@@ -73,8 +73,29 @@ Properties:
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/component/TbtQuadBackgroundComponent.html)
 
 ### IconComponent
+This component renders a single image that can either carve itself out of subsequent layers or just lay under them.  The alignment of the image can be set to any of the sides or corners by setting the horizontal and/or vertical alignment.  This component is useful for adding icon images to things like buttons.
+
+Properties:
+* **imageTexture**: the texture containing the icon image.  It is set during component creation but can also be reset at runtime as needed.
+* **color**: the color that will be multiplied with the icon image texture colors.
+* **alpha**: the overall alpha for the image.  This will be multiplied by the color property's alpha value.
+* **iconScale**: the scale of the icon image relative to the units of the destination.  For example, a scale of 1 rendered to the screen will set the icon's size so that 1 image pixel is 1 screen pixel.
+* **HAlignment**: the horizontal alignment of the image within the layer.  One of HAlignment.Left, HAlignment.Right, or HAlignment.Center.  (Note: setting both VAlignment and HAlignment to Center may have strange results for subsequent layers.)
+* **VAlignment**: the vertical alignment of the image within the layer.  One of VAlignment.Top, VAlignment.Bottom, or VAlignment.Center.  (Note: setting both VAlignment and HAlignment to Center may have strange results for subsequent layers.)
+* **margin**: the padded border around the icon within this layer.
+* **zOffset**: the z-size of the layer.  Useful when layering to create slight stand-offs for subsequent layers.
+* **offset**: the x,y,z offset relative to where the icon would normally be placed.  This can be used to tweak the icon placement to account for misshapen images or just to hand align things when pure automatic alignment won't work.
+* **overlay**: set to true when the icon's size and positioning should not affect the next layer.  It's really kind of an 'underlay' as it affects the subsequent layers.  This is the one case where VAlignment and HAlignment might logically be set to Center as it means the image would be centered underneath whatever layers follow, such as text, for example.
 
 ### DynamicInsetsComponent
+This is a positioning component only has none of its own geometry.  It is like the regular InsetsComponent except that it defines its insets dynamically based on the actual size it's given versus its own preferred size.  Inset3f values represent fractions of the "gap" between actual and preferred size.
+
+For example, if the preferred size of the component is 200x100 but the actual layout wants to render the component as 300x200 then if Insets3f is all 0.5, 0.5, 0.5, etc. the subsequent layers will be placed directly in the center, a 50 unit gap on all sides. (0.5 * (300-200)) = 50  (0.5 * (200-100)) = 50
+
+On the other hand, if the Insets3f is top=0, bottom=1, left=0, right=1 then the subsequent layers will be placed in the upper left, ie: the lower right calculated insets become the full 100x100.
+
+Properties:
+* **insets**:the dynamic insets as fractions of the difference between preferred and actual size.  Note: actual values are 'balanced' so that they always add to 1.0.  So if insets top=50 and bottom=50 are passed in then they are converted to 0.5 and 0.5.
 
 ## Internal Components
 
