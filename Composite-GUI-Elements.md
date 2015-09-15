@@ -79,7 +79,7 @@ Presents a subset grid of Panels as defined by a GridModel.  The GridModel can l
 
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/GridPanel.html)
 
-## OptionPanel and state (proto)
+## OptionPanel and State (proto)
 OptionPanel presents an option title, a message, and a set of option actions to the user.  The message portion of the panel can be augmented with additional components as needed.  This is similar to Swing's JOptionPane in functionality and can be used for quickly presenting info, error, or warning types of messages to the user.  It can also be extended to ask for specific values (say if the message element is enhanced to have a TextField or other selector).
 
 OptionPanelState provides modal option panel support where the option panel is the only thing that can receive mouse/touch input until closed.  Simply add this once to the state manager and the app can easily present modal messages to the user using the convenience show() and showError() methods.
