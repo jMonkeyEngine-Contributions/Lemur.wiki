@@ -36,6 +36,8 @@ This the base class for all of the standard GUI elements.  It supports the follo
 * **insetsComponent**: Overrides the insets value with a component that sits under the border component and can provide dynamic insets capability.  Defaults to InsetsComponent if the insets property is set.
 * **alpha**: Sets the alpha for any ColoredComponents in the component stack and also recurses to any child elements.  This can be used to fade in/out a whole hierarchy of GUI elements.
 
+See: [Component Layer Breakout](#component-layer-breakout) for an overview of how border, background, etc. components fit together.
+
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Panel.html)
 
 ## Container
@@ -60,6 +62,12 @@ Properties:
 * **shadowColor**: sets the shadow color.  Defaults to 'null' indicating that there will be no shadow.
 * **shadowOffset**: sets the 3D offset of the shadow text from the main text.  This can be used to position the shadow to look farther or closer to the text as needed.  It can also be used to move the shadow above the text which when combined with the shadowColor can be used to make a bevel highlight instead.  Defaults to Vector3f(1,-1,-1).
 
+### Component Layer Breakout
+The above layers combined with the Panel layers, combine to look like the following image:
+![Button Breakout](http://i.imgur.com/7iyOVuy.png)
+
+Because Button inherits all of its component layer settings from Label the image works here.  The only different between a Button and a Label in this case is that a Button typically has a default background where as a Label doesn't.
+
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Label.html)
 
 ## Button
@@ -71,6 +79,8 @@ Includes all of Label's properties in addition to the following:
 * **enabled**: if set to false, the button will not notify button action commands.  No visible state change is enacted when the button is disabled (yet).
 * **pressed**: (read only) returns true if the button is currently being pressed (Down received but no Up yet.)
 * **highlighOn**: (read only) returns true if the button is in HighlightOn state, ie: the mouse is hovering over the button.
+
+See: [Component Layer Breakout](#component-layer-breakout) for an overview of how border, background, etc. components fit together.
 
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Button.html)
 
