@@ -7,6 +7,7 @@
     * [Panel ](Base-GUI-Elements#panel)
     * [Container](Base-GUI-Elements#container)
     * [Label](Base-GUI-Elements#label)
+        * [Component Layer Breakout](Base-GUI-Elements#component-layer-breakout)
     * [Button](Base-GUI-Elements#button)
     * [TextField](Base-GUI-Elements#textfield)
 

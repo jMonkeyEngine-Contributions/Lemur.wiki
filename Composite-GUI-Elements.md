@@ -7,7 +7,7 @@
     * [TabbedPanel](Composite-GUI-Elements#tabbedpanel)
     * [RollupPanel](Composite-GUI-Elements#rolluppanel)
     * [GridPanel (proto)](Composite-GUI-Elements#gridpanel-proto)
-    * [OptionPanel and OptionPanelState (proto)](Composite-GUI-Elements#optionpanel-and-optionpanelstate-proto)
+    * [OptionPanel and State (proto)](Composite-GUI-Elements#optionpanel-and-state-proto)
     * [ActionButton (proto)](Composite-GUI-Elements#actionbutton-proto)
 
 <!-- TOC:end -->
