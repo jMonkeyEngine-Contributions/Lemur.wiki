@@ -68,6 +68,8 @@ The above layers combined with the Panel layers, combine to look like the follow
 
 Because Button inherits all of its component layer settings from Label the image works here.  The only different between a Button and a Label in this case is that a Button typically has a default background where as a Label doesn't.
 
+>Note: the 'border' layer is not represented in the diagram but it would fall below the 'background' layer.  It's a relatively new default layer which is part of the reason why Button styles tend to use 'background' instead of 'border'.
+
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Label.html)
 
 ## Button
