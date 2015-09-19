@@ -1,3 +1,4 @@
+<!-- generated:Sat Sep 19 01:17:03 EDT 2015 -->
 [Buy me a donut at Patreon](https://www.patreon.com/pspeed42?ty=h)
 # Table of Contents
 * [Getting Started](Getting-Started)
