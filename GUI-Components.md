@@ -2,6 +2,8 @@
 <!-- TOC:start -->
 * [GUI Components](GUI-Components#gui-components)
     * [Component Layout](GUI-Components#component-layout)
+        * [Calculating Preferred Size](GUI-Components#calculating-preferred-size)
+        * [Reshape](GUI-Components#reshape)
     * [Base Components](GUI-Components#base-components)
         * [QuadBackgroundComponent](GUI-Components#quadbackgroundcomponent)
         * [TbtQuadBackgroundComponent](GUI-Components#tbtquadbackgroundcomponent)
