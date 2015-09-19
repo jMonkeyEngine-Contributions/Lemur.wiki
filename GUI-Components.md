@@ -37,13 +37,13 @@ In a shrunk down expanded view, these might look like this:
 ![Test Button Expanded](http://i.imgur.com/IPjZS9l.png)
 
 ### Calculating Preferred Size
-Preferred size is calculated by starting at the top component layer and working down.  Each new component has a chance to add to the preferred size.  
+Lemur calculates preferred size by starting at the top component layer and working down.  Each new component has a chance to add to the preferred size.  
 ![Preferred Size](http://i.imgur.com/CSf53Et.png)
 
 This is not necessarily a straight forward process.  For example, the icon component layer might add to a different axis if it is aligned to the top instead of the left.  It might add to both axes if it is in the upper left, for example.
 
 ### Reshape
-The parent of the GUI element, when taking all preferred size into account and jiving that with whatever other constraints it is under (container layouts, etc.) will then reshape the components starting from the bottom.  
+The parent of the GUI element, when taking all preferred size into account and jiving that with whatever other constraints it is under (container layouts, etc.) will then reshape the components starting from the bottom.  Lemur's component stack then performs the reshape process as follows:
 
 ![reshape](http://i.imgur.com/E1VYiEm.png)
 
