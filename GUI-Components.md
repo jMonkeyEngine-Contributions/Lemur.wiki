@@ -1,6 +1,7 @@
 # GUI Components
 <!-- TOC:start -->
 * [GUI Components](GUI-Components#gui-components)
+    * [Component Layout](GUI-Components#component-layout)
     * [Base Components](GUI-Components#base-components)
         * [QuadBackgroundComponent](GUI-Components#quadbackgroundcomponent)
         * [TbtQuadBackgroundComponent](GUI-Components#tbtquadbackgroundcomponent)

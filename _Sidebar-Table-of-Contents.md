@@ -1,4 +1,4 @@
-<!-- generated:Sat Sep 19 01:17:03 EDT 2015 -->
+<!-- generated:Sat Sep 19 01:53:58 EDT 2015 -->
 [Buy me a donut at Patreon](https://www.patreon.com/pspeed42?ty=h)
 # Table of Contents
 * [Getting Started](Getting-Started)
@@ -29,6 +29,7 @@
     * [SpringGridLayout](Containers-and-Layouts#springgridlayout)
     * [BoxLayout](Containers-and-Layouts#boxlayout)
 * [GUI Components](GUI-Components#gui-components)
+    * [Component Layout](GUI-Components#component-layout)
     * [Base Components](GUI-Components#base-components)
     * [Internal Components](GUI-Components#internal-components)
 * [Styling](Styling#styling)
