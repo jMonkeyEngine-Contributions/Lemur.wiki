@@ -41,9 +41,13 @@ This is not necessarily a straight forward process.  For example, the icon compo
 ### Reshape
 The parent of the GUI element, when taking all preferred size into account and jiving that with whatever other constraints it is under (container layouts, etc.) will then reshape the components starting from the bottom.  
 
+![reshape](http://i.imgur.com/E1VYiEm.png)
 
+Each layer in this case gets a chance to move the 'origin' offset and shrink the size that the next layer will use.  So in this example, the size starts out as the full size of the component and the offset starts at 0,0 at the bottom layer.  The background layer nudges the offset in by the margin and shrinks the bounds by margin * 2.  The icon layer moves its geometry to the origin and makes sure it is sized appropriately and then moves the origin by the rendered icon width and subtracts that same width from the size.  The text layers are now setup to put the text in the appropriate location.
 
-Each layer in this case gets a chance to move the 'origin' offset and shrink the size that the next layer will use.
+TextComponent is a fully expanding component and so doesn't adjust the offset of size at all.  There is technically no space left after it has rendered so the values wouldn't have any meaning.  However, it is useful to be able to stack these layers as seen.  In this way, top-level layers will often consume all of the rest of the size but otherwise not adjust the offset or size for the next layers.  This is what allows the shadow text and regular text to use the same position and offset.
+
+In this example, the shadow layer will actually render its text at an offset from the supplied offset.  This points out how the layers can choose to move outside of this 'bounds' if they want to for whatever reason.  They are technically breaking the layout at that point but it's useful for some kinds of layers like text shadows or icon overlays and so on.  The two step preferred size calculation and then reshape is more of a strong guideline.
 
 ## Base Components
 ### QuadBackgroundComponent
