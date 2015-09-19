@@ -100,6 +100,14 @@ Properties:
 ## Internal Components
 
 ### InsetsComponent
+This component carves out some specific subset of space for the next component layer based on the Insets3f object provided.  The Insets3f object defines the amount of border space for each of the directions: top, left, bottom, right, front, and back.  These correspond to +y, -x, -y, +x, +z, and -z respectively.
+
+During preferred size calculation, the InsetsComponent will add its insets values to the preferred size.  During reshape() layout, it will adjust the offset by left, bottom, and back.  It will decrease the side for the child to size - all insets3f fields.
+
+For example, if the insets are Insets3f(2, 5, 2, 5, 1, 1) and set as the 'insets' layer of the GUI element then if the next layer's preferred size is 100x100x1 then the real preferred size will be calculated as 110x104x3.  Generally, the next layer is the border or background layer.  If the reshape() comes in as 0,0 with a size of 200x100x5 then the InsetsComponent will pass 5, 2 as the offset to the next layer and 190, 96, 3 as the size.
+
+Properties:
+* **insets**: the Insets3f values that will be added to the preferred size and subtracted from reshapes.
 
 ### TextComponent
 
