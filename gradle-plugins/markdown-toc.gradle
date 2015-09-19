@@ -42,6 +42,12 @@ class MarkdownToc extends SourceTask {
             if( toIndex.isEmpty() ) {
                 return;
             }
+            // Allow directly included lines in the TOC if they
+            // are prefixed with /
+            if( toIndex.startsWith('/') ) {
+                toc.add(toIndex.substring(1));
+                return;
+            }
             def (file, depth) = toIndex.tokenize(':')
             
             def indexDepth = 3;
@@ -54,7 +60,7 @@ class MarkdownToc extends SourceTask {
         }
 
         // Write the file
-        destFile.write('# Table of Contents\n')
+        destFile.write('<!-- generated:' + new Date() + ' -->\n');
         toc.each {
             destFile << it + '\n'
         }
