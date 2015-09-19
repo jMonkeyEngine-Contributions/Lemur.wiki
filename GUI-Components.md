@@ -27,6 +27,8 @@ Therefore, to understand how to tweak a GUI element to get a specific look, it i
 ## Component Layout
 Lemur uses a flexible layer-based approach to how components are sized and positioned relative to their next and previous layers.  Each lower layer acts as a decorator to the layer above.  Thus the top layer controls the 'preferred size' of the whole stack while ultimately the bottom layer controls the 'actual size'.
 
+For common component usage, it is not necessary to know this information in detail.  It is provided as background as it helps explain some of the other properties like offsets and margins, etc..  It is also vitally useful to anyone writing their own custom components.
+
 Here is the test button in more detail:  
 ![Test Button](http://i.imgur.com/4IaGunm.png)  
 The second image shows hard borders for how all of the different layers might be sized, from background layer, to icon layer, to text box and text within it.
