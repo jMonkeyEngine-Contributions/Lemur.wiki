@@ -21,6 +21,9 @@ For example, a [Button](Base-GUI-Elements#button) is built from several differen
 
 Therefore, to understand how to tweak a GUI element to get a specific look, it is necessary to understand the GUI components that Lemur provides.  Or to know how to [write your own](Creating-Custom-Components#creating-custom-components).
 
+## Component Layout
+Under construction.
+
 ## Base Components
 ### QuadBackgroundComponent
 This component renders a simple colored or textured 2D quad that shrinks/expands with the GUI element.  (The texture is stretched directly without any special processing.  For a texture that stretches only part and leaves the borders a common scale, see: [TbtQuadBackgroundComponent](#TbtQuadBackgroundComponent))
@@ -100,7 +103,7 @@ Properties:
 ## Internal Components
 
 ### InsetsComponent
-This component carves out some specific subset of space for the next component layer based on the Insets3f object provided.  The Insets3f object defines the amount of border space for each of the directions: top, left, bottom, right, front, and back.  These correspond to +y, -x, -y, +x, +z, and -z respectively.
+This is a positioning component and renders no geometry on its own.  The component carves out some specific subset of space for the next component layer based on the Insets3f object provided.  The Insets3f object defines the amount of border space for each of the directions: top, left, bottom, right, front, and back.  These correspond to +y, -x, -y, +x, +z, and -z respectively.
 
 During preferred size calculation, the InsetsComponent will add its insets values to the preferred size.  During reshape() layout, it will adjust the offset by left, bottom, and back.  It will decrease the side for the child to size - all insets3f fields.
 
@@ -110,5 +113,18 @@ Properties:
 * **insets**: the Insets3f values that will be added to the preferred size and subtracted from reshapes.
 
 ### TextComponent
+This component renders a single layer of text, potentially aligning it within the GUI element's component space.  This is used as both the label text and shadow text in a Label GUI element and its subclasses.
+
+Properties:
+* **text**: the text that is displayed in the component.
+* **font**: the font used to render the text.
+* **fontSize**: the size used to scale the font.
+* **color**: the color of the rendered text.
+* **alpha**: the separate alpha that is multiplied by the color's alpha value for fading the text in/out.
+* **HAlignment**: the horizontal alignment of the text within the total component shape.
+* **VAlignment**: the vertical alignment of the text within the total component shape.
+* **offset**: an x,y,z offset from the text's default position.  Can be used to 'move' the text relative to where it would normally render as might be done for shadow or highlight layers.
+* **layer**: forces the text to sort above or below some other geometry with a layer value.  Layers are specific to Lemur's geometry comparators that allow a crude layer-based front/back sorting within the scene graph structure.
+
 
 ### TextEntryComponent
