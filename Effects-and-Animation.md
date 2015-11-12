@@ -210,7 +210,9 @@ In this example, we'll configure open and close effects and apply them to a Pane
 
 That sets up the panel to support runEffect("open") and runEffect("close") (presuming it is already attached to something).  The open will take 2 seconds and the close will take 1 second.
 
-_But wait!  Don't we have to do something to handle the interrupting and stuff?!?_  Nope.  In this case for simple tween-based animations, the right thing will be done.  If myPanel.runEffect("close") happens before the open has completed, the open animation will be canceled and the close animation will be fast forwarded to skip what was remaining in the open animation.
+_But wait!  Don't we have to do something to handle the interrupting and stuff?!?_  Nope.  In this case for simple tween-based animations, the right thing will be done.  
+
+If myPanel.runEffect("close") happens before the open has completed, the open animation will be canceled and the close animation will be fast forwarded to skip what was remaining in the open animation.
 
 So if open is only 1 second into its animation when runEffect("close") is called then the close animation will be fast-forwarded to 0.5 seconds (half of its time because half of open had completed).
 
