@@ -126,6 +126,7 @@ Replaced effects are automatically canceled and the new effect is 'fast-forward'
 Effects can be setup through style attributes similar to any other styleable attribute.  The different here is that the effects value is a Map of names to Effect objects.  The styling API will automatically merge these maps in an intelligent way based on the styling containment that is configured.
 
 For example, if a general button effect is registered like (in style language form):
+
     selector("button", "myStyle") {
         effects = [
             click:new PlayBeepEffect(),
@@ -133,9 +134,11 @@ For example, if a general button effect is registered like (in style language fo
             deactivate:new MyUnhighlightEffect()
         ]
     }
+
 That registers a set of effects that will be applied to all buttons by default.
 
 It is then possible to override this for just slider buttons in the normal style way:
+
     selector("slider", "button", "myStyle") {
         effects = [
             click:new PlayClickEffect(),
