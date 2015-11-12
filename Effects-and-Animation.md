@@ -14,7 +14,7 @@
     * [Examples](Effects-and-Animation#examples)
         * [One Off Tween-based Animation](Effects-and-Animation#one-off-tween-based-animation)
         * [Same Example With Smoothing](Effects-and-Animation#same-example-with-smoothing)
-        * [Open/Close Effect](Effects-and-Animation#open-close-effect)
+        * [Open-Close Effect](Effects-and-Animation#open-close-effect)
 
 <!-- TOC:end -->
 
