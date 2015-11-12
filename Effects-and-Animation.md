@@ -187,7 +187,7 @@ The above example will move a spatial from (0, 0, 0) to (100, 100, 0) over a 2 s
 
 This is essentially the same example except that the spatial will move much more smoothly, slowing starting up to a slightly higher speed before slowing down again at the end.  The overall time will remain the same.
 
-### Open/Close Effect
+### Open-Close Effect
 
 In this example, we'll configure open and close effects and apply them to a Panel.  This is an example of reciprocal effects that will interrupt each other.
 
