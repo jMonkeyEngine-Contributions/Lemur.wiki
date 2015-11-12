@@ -158,3 +158,60 @@ All Lemur GUI elements based on Panel will automatically have support for runnin
 
 ## Examples
 
+Without drilling down too deeply, here are some brief examples to give a feel for how the parts work together.
+
+### One Off Tween-based Animation
+
+    AnimationState anim = getState(AnimationState.class);
+    Node someSpatial...
+
+    Tween move1 = SpatialTweens.move(someSpatial, Vector3f.ZERO, new Vector3f(100, 100, 0), 2);
+    Tween move2 = SpatialTweens.move(someSpatial, new Vector3f(100, 100, 0), new Vector3f(200, 0, 0), 2);
+    Tween rotate = SpatialTweens.rotate(someSpatial, null, new Quaternion().fromAngles(0, 0, FastMath.HALF_PI, 2);
+    Tween unrotate = SpatialTweens.rotate(someSpatial, new Quaternion().fromAngles(0, 0, FastMath.HALF_PI, null, 1);
+
+    // Now put it all together
+    Tween overall = Tweens.sequence(move1, rotate, Tweens.parallel(move2, unrotate));
+    anim.add(overall);
+
+The above example will move a spatial from (0, 0, 0) to (100, 100, 0) over a 2 second period.  It will then stop and rotate 90 degrees over a 2 second.  After that it will simultaneously rotate back 90 degrees and move to a new location.  The reverse rotation only lasts for half of the final journey because its length is set to 1 second.
+
+### Same Example With Smoothing
+
+    // All of the same stuff from above... but now with smoothing of the movement here:
+    Tween overall = Tweens.sequence(Tweens.smoothStep(move1), rotate, Tweens.parallel(Tweens.smoothStep(move2), unrotate));
+    anim.add(overall);
+
+This is essentially the same example except that the spatial will move much more smoothly, slowing starting up to a slightly higher speed before slowing down again at the end.  The overall time will remain the same.
+
+### Open/Close Effect
+
+In this example, we'll configure open and close effects and apply them to a Panel.  This is an example of reciprocal effects that will interrupt each other.
+
+    Effect<Panel> open = new AbstractEffect<>("open/close") {
+        public Animation create( Panel target, EffectInfo existing ) {
+            Tween move = SpatialTweens.move(target, Vector3f.ZERO, new Vector3f(200, 200, 0), 2);
+            Tween scale = SpatialTweens.scale(target, 0, 1, 2);
+            return new TweenAnimation(Tweens.smoothStep(Tweens.parallel(move, scale)));
+        }
+    }
+
+    Effect<Panel> close = new AbstractEffect<>("open/close") {
+        public Animation create( Panel target, EffectInfo existing ) {
+            Tween move = SpatialTweens.move(target, new Vector3f(200, 200, 0), Vector3f.ZERO, 1);
+            Tween scale = SpatialTweens.scale(target, 1, 0, 1);
+            return new TweenAnimation(Tweens.smoothStep(Tweens.parallel(move, scale)));
+        }
+    }
+
+    // Now that we've created the effects we can set them to our Panel.
+    myPanel.addEffect("open", open);
+    myPanel.addEffect("close", close);
+
+That sets up the panel to support runEffect("open") and runEffect("close") (presuming it is already attached to something).  The open will take 2 seconds and the close will take 1 second.
+
+_But wait!  Don't we have to do something to handle the interrupting and stuff?!?_  Nope.  In this case for simple tween-based animations, the right thing will be done.  If myPanel.runEffect("close") happens before the open has completed, the open animation will be canceled and the close animation will be fast forwarded to skip what was remaining in the open animation.
+
+So if open is only 1 second into its animation when runEffect("close") is called then the close animation will be fast-forwarded to 0.5 seconds (half of its time because half of open had completed).
+
+The cool thing is that the same thing goes in reverse also.  If close is partially run and runEffect("open") happens then open will skip ahead also.  Integrity is maintained.
