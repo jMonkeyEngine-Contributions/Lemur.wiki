@@ -1,4 +1,4 @@
-<!-- generated:Sat Sep 19 03:39:13 EDT 2015 -->
+<!-- generated:Thu Nov 12 05:10:10 EST 2015 -->
 [Buy me a donut at Patreon](https://www.patreon.com/pspeed42?ty=h)
 # Table of Contents
 * [Getting Started](Getting-Started)
@@ -28,6 +28,11 @@
     * [BorderLayout](Containers-and-Layouts#borderlayout)
     * [SpringGridLayout](Containers-and-Layouts#springgridlayout)
     * [BoxLayout](Containers-and-Layouts#boxlayout)
+* [Effects and Animation](Effects-and-Animation#effects-and-animation)
+    * [Animation](Effects-and-Animation#animation)
+    * [Tween Objects](Effects-and-Animation#tween-objects)
+    * [Effects](Effects-and-Animation#effects)
+    * [Examples](Effects-and-Animation#examples)
 * [GUI Components](GUI-Components#gui-components)
     * [Component Layout](GUI-Components#component-layout)
     * [Base Components](GUI-Components#base-components)

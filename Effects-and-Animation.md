@@ -1,5 +1,18 @@
 # Effects and Animation
 <!-- TOC:start -->
+* [Effects and Animation](Effects-and-Animation#effects-and-animation)
+    * [Animation](Effects-and-Animation#animation)
+    * [Tween Objects](Effects-and-Animation#tween-objects)
+        * [SpatialTweens](Effects-and-Animation#spatialtweens)
+        * [Tweens](Effects-and-Animation#tweens)
+        * [PanelTweens](Effects-and-Animation#paneltweens)
+        * [Future](Effects-and-Animation#future)
+    * [Effects](Effects-and-Animation#effects)
+        * [Channels](Effects-and-Animation#channels)
+        * [Styling](Effects-and-Animation#styling)
+        * [EffectControl](Effects-and-Animation#effectcontrol)
+    * [Examples](Effects-and-Animation#examples)
+
 <!-- TOC:end -->
 
 As of version 1.6, Lemur includes a built-in animation system and a GUI element effects framework that can utilize it to add effects to GUI elements, either directly or through styling.  The base [Animation system](#animation) allows any type of time-based repetitive tasking to be invoked.  This in turn can be used to call a set of [Tween](#tweens-objects) objects which perform interpolation over time.  The [effects system](#effects) then taps into these layers to provide per-GUI-element event based animation. (For example, a button click might run a 'click' animation that creates the appropriate animation tasks to wiggle the button, flash its color, and so on.)
