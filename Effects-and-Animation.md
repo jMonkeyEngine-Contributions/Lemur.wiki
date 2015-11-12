@@ -217,3 +217,5 @@ If myPanel.runEffect("close") happens before the open has completed, the open an
 So if open is only 1 second into its animation when runEffect("close") is called then the close animation will be fast-forwarded to 0.5 seconds (half of its time because half of open had completed).
 
 The cool thing is that the same thing goes in reverse also.  If close is partially run and runEffect("open") happens then open will skip ahead also.  Integrity is maintained.
+
+_Note: this type of interruption only happens because the Effects have specified a channel (in this case "openClose".  Effects that do not specify a channel will always run independently._
