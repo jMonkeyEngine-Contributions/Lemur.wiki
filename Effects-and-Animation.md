@@ -26,6 +26,7 @@ The core of animation is simply doing something over a period of time.  Lemur pr
 A custom animation implementation need only implement the animate() and cancel() methods.
 
 Example:
+
     public class MyCustomAnimation implements Animation {
         public boolean animate( double tpf ) {
             // perform some animation task
