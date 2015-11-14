@@ -22,7 +22,7 @@ As of version 1.6, Lemur includes a built-in animation system and a GUI element 
 
 ![Animation Layers](http://i.imgur.com/xDCRquH.png)
 
-The above diagram illustrates the separation between the various layers of the animation system.  At the bottom, you have Tweens which are reusable chunks that actually do work.  These are usually executed by TweenAnimations in the AnimationState.  The AnimationState may also be executing any arbitrary custom animations that the application registered.  Finally, Effect objects in the EffectControl of a Spatial may execute certain animations on demand and _usually_ these are TweenAnimations (though they don't have to be).
+The above diagram illustrates the separation between the various layers of the animation system.  At the bottom, you have Tweens which are reusable chunks that actually do work, can be chained together, or run in parallel.  These are usually executed by TweenAnimations in the AnimationState.  The AnimationState may also be executing any arbitrary custom animations that the application registered.  Finally, Effect objects in the EffectControl of a Spatial may execute certain animations on demand and _usually_ these are TweenAnimations (though they don't have to be).
 
 ## Animation
 
