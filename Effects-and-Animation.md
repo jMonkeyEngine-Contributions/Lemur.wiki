@@ -20,7 +20,9 @@
 
 As of version 1.6, Lemur includes a built-in animation system and a GUI element effects framework that can utilize it to add effects to GUI elements, either directly or through styling.  The base [Animation system](#animation) allows any type of time-based repetitive tasking to be invoked.  This in turn can be used to call a set of [Tween](#tweens-objects) objects which perform interpolation over time.  The [effects system](#effects) then taps into these layers to provide per-GUI-element event based animation. (For example, a button click might run a 'click' animation that creates the appropriate animation tasks to wiggle the button, flash its color, and so on.)
 
-(insert clever image here showing the layers)
+![Animation Layers](http://i.imgur.com/xDCRquH.png)
+
+The above diagram illustrates the separation between the various layers of the animation system.  At the bottom, you have Tweens which are reusable chunks that actually do work.  These are usually executed by TweenAnimations in the AnimationState.  The AnimationState may also be executing any arbitrary custom animations that the application registered.  Finally, Effect objects in the EffectControl of a Spatial may execute certain animations on demand and _usually_ these are TweenAnimations (though they don't have to be).
 
 ## Animation
 
