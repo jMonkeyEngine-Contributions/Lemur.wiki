@@ -39,7 +39,7 @@ This should be done early during application initialization but after jME has be
     @Override
     public void simpleInitApp() {
 
-        // Initialize the globals access so that the defualt
+        // Initialize the globals access so that the default
         // components can find what they need.
         GuiGlobals.initialize(this);
     ....
