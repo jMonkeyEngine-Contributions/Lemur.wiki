@@ -99,16 +99,16 @@ The following example mirrors the simplified example in the [Precedence](Styling
 ```Java
 Styles styles = GuiGlobals.getInstance().getStyles();
 Attributes attrs;
-attrs = styles.selector("glass");
+attrs = styles.getSelector("glass");
 attrs.set("fontSize", 14);
 
 QuadBackgroundComponent bg = new QuadBackgroundComponent(new ColorRGBA(0, 1, 0, 1));
-attrs = styles.selector("button", "glass");
+attrs = styles.getSelector("button", "glass");
 attrs.set("color", new ColorRGBA(0.5f, 0.75f, 0.75f, 0.85f));
 attrs.set("background", bg);
 
 BitmapFont font = assetManager.loadFont("myFont.fnt");
-attrs = styles.selector("slider", "button", "glass");
+attrs = styles.getSelector("slider", "button", "glass");
 attrs.set("fontSize", 10);
 attrs.set("font", font);
 ```
