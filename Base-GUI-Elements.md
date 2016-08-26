@@ -81,7 +81,7 @@ Action commands can be registered to receive notification for different button e
 Includes all of Label's properties in addition to the following:
 * **enabled**: if set to false, the button will not notify button action commands.  No visible state change is enacted when the button is disabled (yet).
 * **pressed**: (read only) returns true if the button is currently being pressed (Down received but no Up yet.)
-* **highlighOn**: (read only) returns true if the button is in HighlightOn state, ie: the mouse is hovering over the button.
+* **highlightOn**: (read only) returns true if the button is in HighlightOn state, ie: the mouse is hovering over the button.
 
 See: [Component Layer Breakout](#component-layer-breakout) for an overview of how border, background, etc. components fit together.
 
