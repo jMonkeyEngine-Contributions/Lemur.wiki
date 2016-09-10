@@ -23,7 +23,7 @@ Lemur requires a minimal amount of external dependencies, many of which will be 
 
 * [Guava](https://github.com/google/guava) version 12 or later
 * [slf4j](http://www.slf4j.org/download.html) version 1.7.5 or later, plus an adapter for your preferred logging framework. (At minimum, you will need the API jar, something like:  **slf4j-api-1.7.5.jar**)
-* [jME](http://jmonkeyengine.org/downloads/) version 3.1-alpha or later.  (beta1 is recommended)
+* [jME](http://jmonkeyengine.org/downloads/) version 3.1-alpha or later.  (beta1 or above is recommended)
 * (optional but highly recommended) [Groovy](http://www.groovy-lang.org/download.html) version 2.1.9 or later. This is only need if you want to use the style language support and in the end you only need groovy-all.jar. (For example: **groovy-all-2.1.9.jar**)
 
 # Include the Jars
