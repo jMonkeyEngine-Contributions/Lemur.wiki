@@ -37,8 +37,8 @@ If you use a build tool like gradle or maven (or the support in your IDE of choi
 Example of including Lemur and Lemur-proto in a gradle build:
 ```
 dependencies {
-    compile "com.simsilica:lemur:1.8.2"
-    compile "com.simsilica:lemur-proto:1.7.1"
+    compile "com.simsilica:lemur:1.10.1"
+    compile "com.simsilica:lemur-proto:1.9.1"
 }
 ```
 For a full example of a project that uses Lemur in a gradle build, see: [SimEthereal Basic Example](https://github.com/Simsilica/Examples/tree/master/sim-eth-basic)
