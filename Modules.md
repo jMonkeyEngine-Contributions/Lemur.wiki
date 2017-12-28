@@ -87,7 +87,22 @@ Under construction.
 Under construction.
 
 ## Versioned Objects
-Under construction.
+Lemur uses a light-weight approach to watching for changes to properties. Rather than adding listeners to the various controls which notify of changes, Lemur objects provide versioned views of values associated with the widget. This allows the user to store a reference to the versioned value and check if the value has changed in the update loop. This check is very quick (a simple == operator on long values). If a value has changed then the update loop can perform the appropriate operations.
+
+For example, to perform an operation if the value of a `TextField` changes:
+
+    private VersionedReference<DocumentModel> ref;
+
+    TextField myField = new TextField("Initial Value");
+    ref = myField.getModel().createReference();
+
+Then in the `update` method of the associated application state:
+
+    if (ref.update()) {
+        makeUseOfValue(ref.get().getText());
+    }
+
+The `update` method checks if the referenced value has changed and updates the local copy if necessary. This provides a very simple method of reacting to changes without the overhead and pitfalls of a publish/subscribe pattern.
 
 ## Focus Management
 Under construction.
