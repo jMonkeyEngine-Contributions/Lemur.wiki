@@ -76,7 +76,22 @@ Example 2: Drag and Drop.  When the dragged item is clicked, it can consume the 
 Really these example just scratch the surface but the bottom line is that in a drag operation it is important to continue delivering events to the originally clicked object but the additional pick events are also important.  The 'capture' and 'target' parameters reflect this state.
 
 ## InputMapper
-Under construction.
+InputMapper wraps JME's normal InputManager to provide more robust input mapping. Some of it's highlight features are:
+
+* Total decoupling of input mapping and input processing.
+* Ability to map additional inputs to an existing mapping.
+* Ability to map input combinations to existing mappings (shift+w, ctrl+mouse wheel, etc.)
+* Ability to treat 'binary' style state inputs as analog axes. (So 'w' and 's' can map to a single analog 'axis'.)
+* Function groups for toggling input sets on and off.
+
+The logical mapping from a set of inputs to a set of listeners is done through a FunctionId. So on the one hand, code could map the mouse X axis to FunctionId("Mouse Look X") and on the other hand, some other code can listen for events for FunctionId("Mouse Look X"). The registration of one or the other can be done in any order and additional input mappings can be added to FunctionId("Mouse Look X") at any time.
+
+FunctionId contains an optional group designation: FunctionId("Movement", "Mouse Look X"). These groups can be activated or deactivated at the same time.
+
+While your app may choose to define the FunctionIds, inputs, and listeners all in one place, it is recommended to split the FunctionIds and default mappings into a separate class to make the separation clearer. It makes it easier for other code to add listeners to the same functions if it chooses... or multiple app states could map to the same function IDs recognizing that only one state would be used at a time and so on.
+
+Keeping the logical IDs separate is a good practice but it is by no means required.
+
 
 ## Style Support
 The style module can support general 'styled' attributes for any Java classes, not just Lemur's base GUI elements.  This section discusses how this library can be used for regular Java classes or your own non-Lemur custom GUI elements.  For documentation on how to create styles, see the [Styling](Styling) documentation.
