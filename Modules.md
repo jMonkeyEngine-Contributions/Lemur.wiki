@@ -99,7 +99,15 @@ The style module can support general 'styled' attributes for any Java classes, n
 Under construction.
 
 ## Mesh Library
-Under construction.
+The mesh library can deform a standard Mesh on the fly.
+
+MBox behaves similarly to a JME box except it can be 'split' along any of the major axes to provide simple subdivision. I replace the old Box initialization code with MBox so that there are more triangles to morph.
+
+A DMesh is a proper JME Mesh extension that wraps any JME Mesh and modifies it with a specified Deformation function. The deformation function is passed each the position and normal Vector3fs for each vertex and can modify them as desired.
+
+A Deformations utility class provides some default deformation functions. (Just two right now.) The Cylindrical deformation conceptually warps space around some origin at some radius. For example, a flat plane/grid could be warped to a specific curve by placing the origin somewhere off the plane and providing an appropriate radius for the curve.
+
+See [demo](https://github.com/jMonkeyEngine-Contributions/Lemur/blob/master/examples/LemurGems/src/gems/DeformationDemo.java)
 
 ## Versioned Objects
 Lemur uses a light-weight approach to watching for changes to properties. Rather than adding listeners to the various controls which notify of changes, Lemur objects provide versioned views of values associated with the widget. This allows the user to store a reference to the versioned value and check if the value has changed in the update loop. This check is very quick (a simple == operator on long values). If a value has changed then the update loop can perform the appropriate operations.
