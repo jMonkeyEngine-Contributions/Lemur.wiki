@@ -52,7 +52,7 @@ For a Spatial to receive events, it need only have either a MouseEventControl or
 
 Here is a simple example of adding a mouse event listener to a spatial:
 ```Java
-MouseEventControl.addMouseListeners(spatial, new DefaultMouseListener() {
+MouseEventControl.addListenersToSpatial(spatial, new DefaultMouseListener() {
     @Override
     protected void click( MouseButtonEvent event, Spatial target, Spatial capture ) {
         System.out.println("I've been clicked:" + target);
