@@ -17,7 +17,7 @@ These are documented separately because these elements compose a set of child el
 In most cases, the composite elements also provide direct access to their children for direct configuration when styling is not enough or isn't desired.  See the element-specific javadoc for child getters as they are not documented here.
 
 ## Slider
-Presents an adjustable value to the user as a sliding button with increment/decrement buttons at each end.  The slider can either by x-axis aligned or y-axis aligned.  (Z-axis alignment is not yet supported.)
+Presents an adjustable value to the user as a sliding button with increment/decrement buttons at each end.  The slider can either be x-axis aligned or y-axis aligned.  (Z-axis alignment is not yet supported.)
 
 ![Sliders](http://i.imgur.com/Zzuf7l6.png)  
 _Example of x-axis and y-axis sliders in 'glass' style._
