@@ -49,7 +49,7 @@ This is the most advanced and allows a style to only apply to a particular eleme
 ### Attributes
 When setting up styles, attributes can be any name the caller wishes but when styles are applied the will only match with element properties that have been properly annotated.  The particular name of a styled attribute matches the setter name by convention but it need not.  It's always best to check the annotations in the javadoc for a particular element's properties when in doubt.
 
-Example javadoc: [Panel.setBackground()](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Panel.html#setBackground(com.simsilica.lemur.core.GuiComponent)
+Example javadoc: [Panel.setBackground()](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/Panel.html#setBackground(com.simsilica.lemur.core.GuiComponent))
 
 >    setBackground 
 >---------------
