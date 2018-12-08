@@ -63,7 +63,7 @@ Tween objects are small animation units that compose the core of Lemur's reusabl
 
 A Tween does one thing.  It interpolates given some 'time' value between 0 and length.  For example, a Tween that moves a spatial from (0, 0, 0) to (100, 0, 0) over a period of 5.0 would interpolate location and apply it to the spatial based on a 'time' input of 0 to 5.0.
 
-    myMoveTween.interpolate(1); // puts the spatial at 10, 0, 0
+    myMoveTween.interpolate(1); // puts the spatial at 20, 0, 0
     myMoveTween.interpolate(2.5); // puts the spatial at 50, 0, 0
     myMoveTween.interpolate(5); // puts the spatial at 100, 0, 0
     /// and it's clamped so
