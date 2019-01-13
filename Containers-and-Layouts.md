@@ -20,7 +20,7 @@ c.addChild(new Label("Bottom"), Position.South);
 SpringGridLayout is a little more complicated. Each item is added into a grid cell and then the rows and columns are sized based on the items in the cells. How the space is divided across the rows or columns is specified with the FillMode for that axis.
 
 - [Javadoc:SpringGridLayout](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/component/SpringGridLayout.html)
-- [Javadoc:FillMode](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/index.html?com/simsilica/lemur/FillMode.html)
+- [Javadoc:FillMode](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/FillMode.html)
 
 Whether the layout is row-major or column-major is also specified on the constructor. By default, a SpringGridLayout is row-major. Meaning a cell is row, column. Flipping the axes will make it column, row. But these are only notional anyway as the axes are in three-space... so you can even make one in x, z and so on.
 
