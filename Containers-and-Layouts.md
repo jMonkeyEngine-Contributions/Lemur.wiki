@@ -79,6 +79,6 @@ The FillModes try to cover most of the sizing that one might want but eventually
 ## BoxLayout
 BoxLayout you can probably just ignore.
 
-[Javadoc:BoxLayout](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/index.html?com/simsilica/lemur/component/BoxLayout.html)
+[Javadoc:BoxLayout](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/component/BoxLayout.html)
 
 
