@@ -13,7 +13,7 @@ c.addChild(new Label("Top"), Position.North);
 c.addChild(new Label("Bottom"), Position.South);
 ...and so on...
 ```
-[Javadoc:BorderLayout](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/index.html?com/simsilica/lemur/component/BorderLayout.html)
+[Javadoc:BorderLayout](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/component/BorderLayout.html)
 
 ## SpringGridLayout
 
