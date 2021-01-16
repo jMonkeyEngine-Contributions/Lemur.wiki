@@ -24,7 +24,7 @@ Lemur requires a minimal amount of external dependencies, many of which will be 
 * [Guava](https://github.com/google/guava) version 12 or later
 * [slf4j](http://www.slf4j.org/download.html) version 1.7.5 or later, plus an adapter for your preferred logging framework. (At minimum, you will need the API jar, something like:  **slf4j-api-1.7.5.jar**)
 * [jME](http://jmonkeyengine.org/downloads/) version 3.1-alpha or later.  (beta1 or above is recommended)
-* (optional but highly recommended) [Groovy](http://www.groovy-lang.org/download.html) version 2.1.9 or later. This is only need if you want to use the style language support and in the end you only need groovy-all.jar. (For example: **groovy-all-2.1.9.jar**)
+* (optional but highly recommended) [Groovy](http://www.groovy-lang.org/download.html) version 2.1.9 or later. This is only need if you want to use the style language support and in the end you only need groovy-jsr223.jar. (For example: **groovy-jsr223-2.1.9.jar**)
 
 # Include the Jars
 This is IDE specific but you must include the above jars as dependencies for your project. (Lemur is also available on JCenter as a standard gradle/maven dependency.)  For the JME SDK, right click on Libraries in your project tree and select "Add JAR/Folder..."
@@ -37,8 +37,8 @@ If you use a build tool like gradle or maven (or the support in your IDE of choi
 Example of including Lemur and Lemur-proto in a gradle build:
 ```
 dependencies {
-    compile "com.simsilica:lemur:1.11.0"
-    compile "com.simsilica:lemur-proto:1.10.0"
+    compile "com.simsilica:lemur:1.14.0"
+    compile "com.simsilica:lemur-proto:1.11.0"
 }
 ```
 For a full example of a project that uses Lemur in a gradle build, see: [SimEthereal Basic Example](https://github.com/Simsilica/Examples/tree/master/sim-eth-basic)
@@ -60,7 +60,7 @@ This should be done early during application initialization but after jME has be
 # Initializing a Default Style
 Lemur GUI elements by default include no styling at all.  Buttons will not even have borders, etc..  Lemur includes some default styling that you can easily include (or extend the same mechanism to add your own style sets).  
 
-> Note: the default styling feature requires **Groovy** as a project dependency as it uses the groovy-based styling language.  If you use the styling code below then make sure you have some version of groovy-all.jar in your project dependencies.
+> Note: the default styling feature requires **Groovy** as a project dependency as it uses the groovy-based styling language.  If you use the styling code below then make sure you have some version of groovy-all.jar or groovy-jsr223.jar in your project dependencies.
 
 The following will load the default 'glass' style that is included.  (Other styles are currently under construction.)
 
