@@ -3,6 +3,7 @@
 * [Composite GUI Elements](Composite-GUI-Elements#composite-gui-elements)
     * [Slider](Composite-GUI-Elements#slider)
     * [ProgressBar](Composite-GUI-Elements#progressbar)
+    * [Selector aka Dropdown (proto)](Composite-GUI-Elements#selector-aka-dropdown-proto)
     * [ListBox (proto)](Composite-GUI-Elements#listbox-proto)
     * [TabbedPanel](Composite-GUI-Elements#tabbedpanel)
     * [RollupPanel](Composite-GUI-Elements#rolluppanel)
@@ -58,6 +59,11 @@ For styling, each nested element's style element ID is based on the element ID u
 * **.value**: The Panel that grows/shrinks to show the progress value within the .container.
 
 [See also: _javadoc_](http://jmonkeyengine-contributions.github.io/Lemur/javadoc/Lemur/com/simsilica/lemur/ProgressBar.html)
+
+## Selector aka Dropdown (proto)
+Presents a single option with a button to open up a floating listbox with all the available choices
+
+[See also: _javadoc_](https://jmonkeyengine-contributions.github.io/Lemur/javadoc/LemurProto/com/simsilica/lemur/Selector.html)
 
 ## ListBox (proto)
 Presents a list of values to the user that can be selected.  A scroll bar is provided to allow presenting more values than would otherwise fit in one view.
